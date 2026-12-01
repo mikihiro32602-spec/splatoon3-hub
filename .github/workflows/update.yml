@@ -19,8 +19,10 @@ jobs:
   update-and-deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Clone repository directly
+        run: |
+          git clone "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" .
+          git checkout main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -43,7 +45,7 @@ jobs:
           git add data/status.json
           if ! git diff --staged --quiet; then
             git commit -m "chore: update Splatoon 3 data ($(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST'))"
-            git push
+            git push origin main
           fi
 
       - name: Setup GitHub Pages
