@@ -1,5 +1,5 @@
 {
-  "last_updated_jst": "2026-12-01 17:16 JST",
+  "last_updated_jst": "2026-12-01 17:22 JST",
   "news": [],
   "videos": [
     {
@@ -24,13 +24,6 @@
       "published_at": "2026-11-28T11:26:38Z"
     },
     {
-      "title": "リッター「敵リッター押さえてみた。」",
-      "channel": "ぽんしばの庭",
-      "url": "https://www.youtube.com/watch?v=-nH9PvUPTpY",
-      "thumbnail": "https://i.ytimg.com/vi/-nH9PvUPTpY/mqdefault.jpg",
-      "published_at": "2026-11-28T09:03:10Z"
-    },
-    {
       "title": "Awkward #shorts #splatoon #splatoon3 #splatoonanimation",
       "channel": "Citrus",
       "url": "https://www.youtube.com/watch?v=BUKoo54HIBg",
@@ -43,6 +36,13 @@
       "url": "https://www.youtube.com/watch?v=fVR0U3V3xKQ",
       "thumbnail": "https://i.ytimg.com/vi/fVR0U3V3xKQ/mqdefault.jpg",
       "published_at": "2026-11-28T08:23:35Z"
+    },
+    {
+      "title": "【実況】現在流行っているイカす稼ぎ #スプラトゥーン3 #splatoon3 #スプラ3 #レイダース #スプラトゥーンレイダース",
+      "channel": "さしぶー【ゲーム解説】",
+      "url": "https://www.youtube.com/watch?v=Uaahc12FTGQ",
+      "thumbnail": "https://i.ytimg.com/vi/Uaahc12FTGQ/mqdefault.jpg",
+      "published_at": "2026-11-28T11:53:42Z"
     }
   ]
 }
