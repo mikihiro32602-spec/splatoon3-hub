@@ -49,6 +49,49 @@
       padding-left: 10px;
       border-left: 4px solid var(--accent);
     }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 720px) {
+      .guide-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .guide-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .guide-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border-radius: 999px;
+      padding: 2px 10px;
+      margin-bottom: 8px;
+    }
+    .guide-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+    .guide-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+    .guide-list li {
+      margin-bottom: 6px;
+    }
+    .guide-list li:last-child {
+      margin-bottom: 0;
+    }
     .news-list {
       display: grid;
       grid-template-columns: 1fr;
@@ -148,6 +191,11 @@
       <div class="meta" id="updated-at">最終更新: 読み込み中...（毎日 7:00 / 19:00 自動更新）</div>
     </header>
 
+    <h2>アプデ・短射程シューター・強ポジまとめ</h2>
+    <div class="guide-grid" id="guide-grid">
+      <div class="empty">読み込み中...</div>
+    </div>
+
     <h2>最新ニュース・お知らせ</h2>
     <div class="news-list" id="news-list">
       <div class="empty">読み込み中...</div>
@@ -160,13 +208,62 @@
   </div>
 
   <script>
+    const FALLBACK_GUIDES = [
+      {
+        category: "アプデ情報",
+        title: "Ver. 12.0.0 / 12.0.1 の主な変更点",
+        points: [
+          "バンカラマッチ（チャレンジ）のマッチメイク調整および不具合修正が実施",
+          "ボールド・シャープマーカーは火力強化の一方でインク消費量が増加（.52は塗り半径縮小）",
+          "サメライドは爆発後の無敵時間が延びつつ爆発範囲が縮小、マルチミサイルやエナスタにも調整",
+        ],
+      },
+      {
+        category: "短射程シューター",
+        title: "短射程シューターの注目・立ち回りポイント",
+        points: [
+          "足元と周囲の塗りを確保して機動力と逃げ道を先に作るのが基本",
+          "真正面から射程勝ちを狙わず、遮蔽物や横回り込み・潜伏で相手のエイムをずらす",
+          "長射程や高台にはサブで圧をかけ、味方のヘイトが向いたタイミングでのカバー・キルを意識",
+        ],
+      },
+      {
+        category: "ステージ強ポジ",
+        title: "強いポジション（強ポジ）の4条件と運用",
+        points: [
+          "①高台、②退路（逃げ道）がある、③味方とカバーし合える、④障害物で射線を切れる",
+          "ポジションに入る前に足元の塗りを整え、不利や囲まれそうなら早めに引く",
+          "エリアは塗り・抑え、ヤグラ・ホコは関門や進路を見張れる位置と状況に応じた移動が重要",
+        ],
+      },
+    ];
+
+    function renderGuides(guides) {
+      const guideEl = document.getElementById("guide-grid");
+      const list = Array.isArray(guides) && guides.length > 0 ? guides : FALLBACK_GUIDES;
+      guideEl.innerHTML = list.map(g => `
+        <div class="guide-card">
+          <span class="guide-tag">${g.category || "メモ"}</span>
+          <h3 class="guide-title">${g.title || ""}</h3>
+          <ul class="guide-list">
+            ${(g.points || []).map(p => `<li>${p}</li>`).join("")}
+          </ul>
+        </div>
+      `).join("");
+    }
+
     async function loadHub() {
+      renderGuides(FALLBACK_GUIDES);
       try {
         const res = await fetch(`./data/status.json?t=${Date.now()}`);
         const data = await res.json();
 
         document.getElementById("updated-at").textContent =
           `最終更新: ${data.updated_at || "不明"}（毎日 7:00 / 19:00 自動更新）`;
+
+        if (Array.isArray(data.guides) && data.guides.length > 0) {
+          renderGuides(data.guides);
+        }
 
         const newsEl = document.getElementById("news-list");
         const news = Array.isArray(data.news) ? data.news : [];
