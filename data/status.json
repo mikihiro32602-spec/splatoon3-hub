@@ -1,48 +1,166 @@
 {
-  "last_updated_jst": "2026-12-01 17:30 JST",
-  "news": [],
+  "updated_at": "2026-12-01 17:43 JST",
+  "guides": [
+    {
+      "category": "アプデ情報",
+      "title": "Ver. 12.0.0 / 12.0.1 の主な変更点",
+      "points": [
+        "バンカラマッチ（チャレンジ）のマッチメイク調整および不具合修正が実施",
+        "ボールド・シャープマーカーは火力強化の一方でインク消費量が増加（.52は塗り半径縮小）",
+        "サメライドは爆発後の無敵時間が延びつつ爆発範囲が縮小、マルチミサイルやエナスタにも調整"
+      ]
+    },
+    {
+      "category": "スプラシューター運用",
+      "title": "スプラシューターの立ち回り・注目ポイント",
+      "points": [
+        "射程と連射力・塗りのバランスが良く、前線維持からキル・カバーまで万能にこなせる",
+        "対面は遮蔽物と足元塗りを活かして横回り込み・潜伏から先手を取り、撃ち合いの土俵を作る",
+        "高台や長射程にはサブで圧をかけ、スペシャルは打開・人数有利の押し込み・高台どかしに切る"
+      ]
+    },
+    {
+      "category": "全ステージ強ポジ（前半）",
+      "title": "ユノハナ / シー Sour / マヒマヒ / アマビ / チョウザメ / ザトウ / ゴンズイ",
+      "points": [
+        "ユノハナ大渓谷：中央高台〜左右通路の確保。崖下や中央低所に長居せず高台から射線を管理",
+        "ゴンズイ地区：中央の高台・橋周辺と左右ルート。塗りを広げて挟み込みと逃げ道を確保",
+        "ヤガラ市場：中央のブロック・高台周り。敵の侵入ルートを遮蔽物で切りつつ側面から詰める",
+        "マヒマヒリゾート＆スパ：水位変化に合わせて中央・高台を素早く取り直し、孤立しないよう注意",
+        "海女美術大学：中央の台座・高台と左右の通路。正面の撃ち合いを避けて横から圧をかける",
+        "チョウザメ造船：中央の高台・ベルトコンベア周辺。相手の高台をサブやスペシャルでどかしてから詰める",
+        "ザトウマーケット：中央の高台・スロープ周り。塗りで足場を作り、敵の潜伏位置をクリアリング"
+      ]
+    },
+    {
+      "category": "全ステージ強ポジ（中盤）",
+      "title": "スメーシー / カジキ / ナンプラー / マテガイ / ナメロウ / キンメダイ / マサバ",
+      "points": [
+        "スメーシーワールド：中央の回転床・高台。床の動きに合わせて射線と退路を常に意識",
+        "カジキ空港：中央広場〜左右の高台・通路。見通しが良い場所では遮蔽物を使って射線を切る",
+        "ナンプラー遺跡：中央高台と左右ルート。足場が狭い箇所が多いため、塗り状況と落下・囲まれに注意",
+        "マテガイ放水路：中央高台〜左右の通路。高台から下へ降りるタイミングと退路の確保が鍵",
+        "ナメロウ金属：中央のエリア・高台周辺。左右の移動ルートを活かして相手の視線を散らす",
+        "キンメダイ美術館：中央の回転台・高台。回転台の上は狙われやすいため、壁や高台と組み合わせて使う",
+        "マサバ海峡大橋：中央〜橋上の高台・遮蔽物。一本道になりやすいため、無理な突撃を控えて挟む"
+      ]
+    },
+    {
+      "category": "全ステージ強ポジ（後半・追加）",
+      "title": "クサヤ / ヒラメ / マンタ / タラポート / コンブ / オヒョウ / タカアシ / デカライン / カラマリア",
+      "points": [
+        "クサヤ温泉：中央〜左右の段差・高台。段差を活かした撃ち合いと、裏取り・側面ケアが重要",
+        "ヒラメが丘団地：高低差のある屋根・高台が要。高い位置から塗り・キルを作りつつ降り際をケア",
+        "マンタマリア号：中央甲板〜高台・マスト周辺。遮蔽物が多く、潜伏と対面力の見せ場が多い",
+        "タラポートショッピングパーク：中央高台〜左右の通路。高台を取れたら射線管理とカウント維持に集中",
+        "コンブトラック：中央のすり鉢・高台周辺。高低差と壁を活かして相手のエイムをずらす",
+        "オヒョウ海運：コンテナや高台を遮蔽物に使う。コンテナ裏の潜伏・奇襲と退路確保がポイント",
+        "タカアシ経済特区：中央高台と左右のルート。高台を奪われたら無理せず引いて立て直す",
+        "デカライン高架下：中央の高台・広場周辺。塗り広げと高台からの射線コントロールが重要",
+        "バイガイ亭 / カラマリアなど追加ステージ：中央の高台・段差と側面ルートを優先し、孤立を避けて味方と合わせる"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "「GTA6」、ミッションが進まなくなる問題など多岐にわたる修正アップデートを実施",
+      "link": "https://game.watch.impress.co.jp/docs/news/2160691.html",
+      "source": "GAME Watch",
+      "published": "2026-12-01 10:39",
+      "summary": "ロックスター・ゲームスは、プレイステーション 5/Xbox Series X|S用オープンワールドクライムアクション「グランド・セフト・オートVI（GTA6）」において、11月30日にアップデート「GTAVI Title"
+    },
+    {
+      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTUMwek9oWVpyZ3N4NkxTLXJwcW9VOG42R2dBSG40cW9CRTR6MDhGQVd5a2JnYXhfNEJzNnpFckhLMVNITW9DbTZzdEV3OXBSbnNKTG12UnZvNElnX0RZZjhsU2xnZzg2b2E5dVFJVmlseTJBZjhtdDlTNml4VXc?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-27 10:45",
+      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
+    },
+    {
+      "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-18 17:00",
+      "summary": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 Nintendo"
+    },
+    {
+      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-27 10:45",
+      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
+    },
+    {
+      "title": "【スプラ3】アプデ最新情報まとめ｜更新データ【スプラトゥーン3】 - GameWith",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TWWJ5dlYzV2JYdEh6Q1RpbUoweVRHb3VUbU1lbjFQeXJkMC1MTWNWbG1UZ212Q3BPeGlYX0R1WVRYMl96cUs2MFRlMzk?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "【スプラ3】アプデ最新情報まとめ｜更新データ【スプラトゥーン3】 GameWith"
+    },
+    {
+      "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
+    },
+    {
+      "title": "「スプラ3」マッチメイクを一部変更へ。更新データ「Ver.12.0.0」を11月18日配信（GAME Watch） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwSzBPSjBuTk15RWhPSUdFSHhvb1dsWGtYMGR0Q2lNVDZHdVNKT0lGNG9GQ3Z2RVlReTV1YlZrTHljTEdyaVk1N0Z6RnlHYnNZLVp0c1ZpX0VuZ0xQbXhuQWxwU3hLdlRBdU52WjFxLXlyR29iU0ZUV01tTU5jY2c?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "「スプラ3」マッチメイクを一部変更へ。更新データ「Ver.12.0.0」を11月18日配信（GAME Watch） Yahoo!ニュース"
+    },
+    {
+      "title": "6月11日 10時より『スプラトゥーン3』更新データ Ver. 11.2.0が配信予定 - Nintendo DREAM WEB",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVREVyeklnWjVQd1owcFRlajNQc1pzRUpRWG5KbnlEU3JMemJLckRPdjFSTGY3eHF0Vl90dXZYZE9RcTY0UFF2eVU2RUlxMzMyeXN3?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-06-10 16:00",
+      "summary": "6月11日 10時より『スプラトゥーン3』更新データ Ver. 11.2.0が配信予定 Nintendo DREAM WEB"
+    }
+  ],
   "videos": [
     {
-      "title": "潜伏ばっかしてると悪いことが起こるらしい【スプラトゥーン3】#shorts #ダークネス山本",
-      "channel": "ダークネス山本",
-      "url": "https://www.youtube.com/watch?v=eCn2-mFkTy8",
-      "thumbnail": "https://i.ytimg.com/vi/eCn2-mFkTy8/mqdefault.jpg",
-      "published_at": "2026-11-28T10:00:26Z"
+      "title": "追いかけっこ / 逃さない～ スプラ3 ヒッセンASH タカアシ経済特区 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=-ngsi91Jd8Y",
+      "thumbnail": "https://i.ytimg.com/vi/-ngsi91Jd8Y/hqdefault.jpg"
     },
     {
-      "title": "〖スプラトゥーン3〗＊が何なのかを教えてあげるチーム哀愁さん",
-      "channel": "天宮 こころ / Amamya Ch.",
-      "url": "https://www.youtube.com/watch?v=Yuw0wmiGWCQ",
-      "thumbnail": "https://i.ytimg.com/vi/Yuw0wmiGWCQ/mqdefault.jpg",
-      "published_at": "2026-11-30T09:26:08Z"
+      "title": "上手すぎるスシ #スプラトゥーン3 #スプラ3 #スプラ #かっこいいキル集 #splatoon3 #シューター #スプラシューター",
+      "channel": "なつなつ",
+      "published": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=BBigX4B3nNQ",
+      "thumbnail": "https://i.ytimg.com/vi/BBigX4B3nNQ/hqdefault.jpg"
     },
     {
-      "title": "【実況】サメライドの知られざる裏技だって！？！？ #スプラトゥーン3 #splatoon3 #スプラ3 #レイダース #スプラトゥーンレイダース",
-      "channel": "さしぶー【ゲーム解説】",
-      "url": "https://www.youtube.com/watch?v=WHkAM2eID5E",
-      "thumbnail": "https://i.ytimg.com/vi/WHkAM2eID5E/mqdefault.jpg",
-      "published_at": "2026-11-28T11:26:38Z"
+      "title": "【スプラトゥーン3】本当の最終決戦はここにあり。自責ワニお兄さんのXマッチ【雑談】",
+      "channel": "Nom1",
+      "published": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=ChFQ4blra94",
+      "thumbnail": "https://i.ytimg.com/vi/ChFQ4blra94/hqdefault.jpg"
     },
     {
-      "title": "Awkward #shorts #splatoon #splatoon3 #splatoonanimation",
-      "channel": "Citrus",
-      "url": "https://www.youtube.com/watch?v=BUKoo54HIBg",
-      "thumbnail": "https://i.ytimg.com/vi/BUKoo54HIBg/mqdefault.jpg",
-      "published_at": "2026-11-28T14:00:31Z"
+      "title": "ウルショ！対面！最高！ #スプラトゥーン3 #スプラ #スプラ3 #ウルトラショット #スプラシューター #スシ",
+      "channel": "MARE.",
+      "published": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=mwWeodS6ZS8",
+      "thumbnail": "https://i.ytimg.com/vi/mwWeodS6ZS8/hqdefault.jpg"
     },
     {
-      "title": "【実況】現在流行っているイカす稼ぎ #スプラトゥーン3 #splatoon3 #スプラ3 #レイダース #スプラトゥーンレイダース",
-      "channel": "さしぶー【ゲーム解説】",
-      "url": "https://www.youtube.com/watch?v=Uaahc12FTGQ",
-      "thumbnail": "https://i.ytimg.com/vi/Uaahc12FTGQ/mqdefault.jpg",
-      "published_at": "2026-11-28T11:53:42Z"
+      "title": "スプラシューターでガチヤグラの最高値更新を目指す夜活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
+      "channel": "ぷーの実況がむしゃらスプラトゥーン",
+      "published": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=QvwmRLOv8f4",
+      "thumbnail": "https://i.ytimg.com/vi/QvwmRLOv8f4/hqdefault.jpg"
     },
     {
-      "title": "【神回】とてもかわいい中学生がこちらです。【splatoon3】",
-      "channel": "かめちゃんねる",
-      "url": "https://www.youtube.com/watch?v=WjfAw-U-8Ds",
-      "thumbnail": "https://i.ytimg.com/vi/WjfAw-U-8Ds/mqdefault.jpg",
-      "published_at": "2026-11-29T01:00:27Z"
+      "title": "ウルトラショットキル集 Trizooka Splats #2",
+      "channel": "SplatWorld",
+      "published": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=VYO4elzGg1c",
+      "thumbnail": "https://i.ytimg.com/vi/VYO4elzGg1c/hqdefault.jpg"
     }
   ]
 }
