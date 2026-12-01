@@ -1,115 +1,160 @@
-import datetime
-import json
+﻿import json
 import os
-from pathlib import Path
-from zoneinfo import ZoneInfo
-
+import re
+from datetime import datetime, timezone, timedelta
+from html import unescape
+from urllib.parse import quote
 import feedparser
 import requests
 
-JST = ZoneInfo("Asia/Tokyo")
-now = datetime.datetime.now(JST)
+JST = timezone(timedelta(hours=9))
 
-root = Path(__file__).resolve().parent.parent
-data_path = root / "data" / "status.json"
-data_path.parent.mkdir(parents=True, exist_ok=True)
-
-previous_data = {}
-if data_path.exists():
-    try:
-        previous_data = json.loads(data_path.read_text(encoding="utf-8"))
-    except json.JSONDecodeError:
-        previous_data = {}
-
-# 1. RSSフィードから関連記事を抽出
-rss_urls = [
-    "https://topics.nintendo.co.jp/rss",
+RSS_FEEDS = [
+    ("任天堂トピックス", "https://www.nintendo.com/jp/topics/rss.xml"),
+    ("4Gamer", "https://www.4gamer.net/rss/index.xml"),
+    ("GAME Watch", "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf"),
+    ("Googleニュース (スプラトゥーン3)", f"https://news.google.com/rss/search?q={quote('スプラトゥーン3')}&hl=ja&gl=JP&ceid=JP:ja"),
 ]
-keywords = ("スプラトゥーン3", "スプラトゥーン", "Splatoon 3", "Splatoon")
 
-collected_news = []
-for url in rss_urls:
-    feed = feedparser.parse(url)
-    for entry in getattr(feed, "entries", []):
-        title = (entry.get("title") or "").strip()
-        link = (entry.get("link") or "").strip()
-        published = (entry.get("published") or entry.get("updated") or "").strip()
-        if link and any(k.lower() in title.lower() for k in keywords):
-            collected_news.append({
-                "title": title,
-                "url": link,
-                "published": published,
-            })
+KEYWORDS = [
+    "スプラトゥーン3",
+    "スプラトゥーン",
+    "splatoon 3",
+    "splatoon3",
+    "splatoon",
+    "サーモンラン",
+    "フェス",
+    "バンカラ",
+]
 
-seen_urls = set()
-news_items = []
-for item in collected_news:
-    if item["url"] not in seen_urls:
-        seen_urls.add(item["url"])
-        news_items.append(item)
-news_items = news_items[:8]
 
-if not news_items and previous_data.get("news"):
-    news_items = previous_data["news"]
+def clean_text(text: str) -> str:
+    if not text:
+        return ""
+    no_tags = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", unescape(no_tags)).strip()
 
-# 2. YouTube Data API v3 で話題動画を検索
-api_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
-videos = []
 
-if api_key:
-    published_after = (
-        (now - datetime.timedelta(days=3))
-        .astimezone(datetime.timezone.utc)
-        .strftime("%Y-%m-%dT%H:%M:%SZ")
-    )
+def is_splatoon_related(title: str, summary: str) -> bool:
+    target = f"{title} {summary}".lower()
+    return any(kw.lower() in target for kw in KEYWORDS)
+
+
+def format_entry_date(entry) -> str:
+    for attr in ("published_parsed", "updated_parsed"):
+        parsed = getattr(entry, attr, None)
+        if parsed:
+            dt = datetime(*parsed[:6], tzinfo=timezone.utc).astimezone(JST)
+            return dt.strftime("%Y-%m-%d %H:%M")
+    return datetime.now(JST).strftime("%Y-%m-%d %H:%M")
+
+
+def fetch_news(limit: int = 8) -> list[dict]:
+    matched = []
+    fallback = []
+    seen_links = set()
+
+    for source_name, url in RSS_FEEDS:
+        try:
+            feed = feedparser.parse(url)
+            for entry in getattr(feed, "entries", [])[:15]:
+                title = clean_text(getattr(entry, "title", ""))
+                link = getattr(entry, "link", "").strip()
+                summary = clean_text(getattr(entry, "summary", ""))
+                if not title or not link or link in seen_links:
+                    continue
+                seen_links.add(link)
+
+                item = {
+                    "title": title,
+                    "link": link,
+                    "source": source_name,
+                    "published": format_entry_date(entry),
+                    "summary": summary[:100],
+                }
+
+                if is_splatoon_related(title, summary):
+                    matched.append(item)
+                elif len(fallback) < 5:
+                    fallback.append(item)
+        except Exception as e:
+            print(f"[WARN] RSS fetch failed ({source_name}): {e}")
+
+    combined = matched[:limit]
+    if len(combined) < 4:
+        for item in fallback:
+            if item["link"] not in {x["link"] for x in combined}:
+                combined.append(item)
+            if len(combined) >= 4:
+                break
+
+    return combined
+
+
+def fetch_videos(limit: int = 6) -> list[dict]:
+    api_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    if not api_key:
+        print("[INFO] YOUTUBE_API_KEY is not set; skipping YouTube fetch.")
+        return []
+
+    params = {
+        "part": "snippet",
+        "q": "スプラトゥーン3",
+        "type": "video",
+        "order": "date",
+        "maxResults": limit,
+        "regionCode": "JP",
+        "relevanceLanguage": "ja",
+        "key": api_key,
+    }
+
     try:
-        resp = requests.get(
-            "https://www.googleapis.com/youtube/v3/search",
-            params={
-                "key": api_key,
-                "part": "snippet",
-                "q": "スプラトゥーン3",
-                "type": "video",
-                "order": "viewCount",
-                "publishedAfter": published_after,
-                "regionCode": "JP",
-                "relevanceLanguage": "ja",
-                "maxResults": 6,
-            },
-            timeout=15,
+        res = requests.get("https://www.googleapis.com/youtube/v3/search", params=params, timeout=15)
+        res.raise_for_status()
+        data = res.json()
+    except Exception as e:
+        print(f"[WARN] YouTube API request failed: {e}")
+        return []
+
+    videos = []
+    for item in data.get("items", []):
+        video_id = item.get("id", {}).get("videoId", "")
+        snippet = item.get("snippet", {})
+        if not video_id:
+            continue
+        thumbnails = snippet.get("thumbnails", {})
+        thumb_url = (
+            thumbnails.get("high", {}).get("url")
+            or thumbnails.get("medium", {}).get("url")
+            or thumbnails.get("default", {}).get("url")
+            or f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
         )
-        resp.raise_for_status()
-        for item in resp.json().get("items", []):
-            vid = item.get("id", {}).get("videoId")
-            snip = item.get("snippet", {})
-            if vid:
-                thumbs = snip.get("thumbnails", {})
-                thumb_url = (
-                    thumbs.get("medium", {}).get("url")
-                    or thumbs.get("high", {}).get("url")
-                    or thumbs.get("default", {}).get("url")
-                    or ""
-                )
-                videos.append({
-                    "title": snip.get("title", ""),
-                    "channel": snip.get("channelTitle", ""),
-                    "url": f"https://www.youtube.com/watch?v={vid}",
-                    "thumbnail": thumb_url,
-                    "published_at": snip.get("publishedAt", ""),
-                })
-    except requests.RequestException as exc:
-        print(f"YouTube API request warning: {exc}")
+        videos.append({
+            "title": clean_text(snippet.get("title", "")),
+            "channel": clean_text(snippet.get("channelTitle", "")),
+            "published": snippet.get("publishedAt", "")[:10],
+            "url": f"https://www.youtube.com/watch?v={video_id}",
+            "thumbnail": thumb_url,
+        })
 
-if not videos and previous_data.get("videos"):
-    videos = previous_data["videos"]
+    return videos
 
-payload = {
-    "last_updated_jst": now.strftime("%Y-%m-%d %H:%M JST"),
-    "news": news_items,
-    "videos": videos,
-}
 
-data_path.write_text(
-    json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-    encoding="utf-8",
-)
+def main() -> None:
+    os.makedirs("data", exist_ok=True)
+    now_jst = datetime.now(JST).strftime("%Y-%m-%d %H:%M JST")
+
+    payload = {
+        "updated_at": now_jst,
+        "news": fetch_news(limit=8),
+        "videos": fetch_videos(limit=6),
+    }
+
+    with open("data/status.json", "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+
+    print(f"Updated data/status.json at {now_jst} (news={len(payload['news'])}, videos={len(payload['videos'])})")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8" />
@@ -6,105 +6,120 @@
   <title>スプラトゥーン3 情報ハブ</title>
   <style>
     :root {
-      --bg: #0f1117;
-      --card: #181c26;
-      --border: #2a3040;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --accent-yellow: #e8f538;
-      --accent-cyan: #22d3ee;
-      --accent-purple: #a855f7;
+      --bg: #0f131a;
+      --card: #181f2c;
+      --card-hover: #20293b;
+      --text: #f3f6fb;
+      --muted: #9aa6bd;
+      --accent: #38bdf8;
+      --accent-2: #a855f7;
+      --border: rgba(255, 255, 255, 0.08);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
     }
     .container {
-      max-width: 820px;
+      max-width: 960px;
       margin: 0 auto;
-      padding: 16px;
     }
     header {
-      background: linear-gradient(135deg, rgba(168,85,247,0.18), rgba(34,211,238,0.12));
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(168, 85, 247, 0.16));
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 16px;
+      padding: 18px 20px;
       margin-bottom: 20px;
     }
-    h1 {
+    header h1 {
       margin: 0 0 6px;
       font-size: 1.35rem;
-      color: var(--accent-yellow);
     }
     .meta {
-      font-size: 0.85rem;
       color: var(--muted);
+      font-size: 0.85rem;
     }
     h2 {
       font-size: 1.05rem;
       margin: 24px 0 12px;
       padding-left: 10px;
-      border-left: 4px solid var(--accent-cyan);
+      border-left: 4px solid var(--accent);
     }
     .news-list {
-      display: flex;
-      flex-direction: column;
+      display: grid;
+      grid-template-columns: 1fr;
       gap: 10px;
     }
-    .news-item {
+    .news-card {
       display: block;
       text-decoration: none;
-      color: var(--text);
+      color: inherit;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 14px;
+      border-radius: 12px;
+      padding: 14px 16px;
+      transition: background 0.15s ease, transform 0.15s ease;
     }
-    .news-item:hover {
-      border-color: var(--accent-cyan);
+    .news-card:hover {
+      background: var(--card-hover);
+      transform: translateY(-1px);
+    }
+    .news-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--accent);
+      margin-bottom: 4px;
     }
     .news-title {
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.98rem;
     }
-    .news-date {
-      font-size: 0.78rem;
+    .news-summary {
+      margin-top: 6px;
       color: var(--muted);
-      margin-top: 4px;
+      font-size: 0.84rem;
     }
     .video-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
     }
+    @media (min-width: 720px) {
+      .video-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
     .video-card {
-      display: flex;
-      flex-direction: column;
+      display: block;
       text-decoration: none;
-      color: var(--text);
+      color: inherit;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       overflow: hidden;
+      transition: background 0.15s ease, transform 0.15s ease;
     }
     .video-card:hover {
-      border-color: var(--accent-purple);
+      background: var(--card-hover);
+      transform: translateY(-1px);
     }
     .video-card img {
+      display: block;
       width: 100%;
       aspect-ratio: 16 / 9;
       object-fit: cover;
-      background: #0b0d12;
     }
     .video-body {
       padding: 10px 12px;
     }
     .video-title {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       display: -webkit-box;
       -webkit-line-clamp: 2;
@@ -112,17 +127,17 @@
       overflow: hidden;
     }
     .video-channel {
-      font-size: 0.78rem;
-      color: var(--muted);
       margin-top: 6px;
+      font-size: 0.76rem;
+      color: var(--muted);
     }
     .empty {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
       color: var(--muted);
       font-size: 0.9rem;
-      background: var(--card);
-      border: 1px dashed var(--border);
-      border-radius: 10px;
-      padding: 14px;
     }
   </style>
 </head>
@@ -130,75 +145,67 @@
   <div class="container">
     <header>
       <h1>スプラトゥーン3 情報ハブ</h1>
-      <div class="meta" id="last-updated">最終更新: 読み込み中...</div>
+      <div class="meta" id="updated-at">最終更新: 読み込み中...（毎日 7:00 / 19:00 自動更新）</div>
     </header>
 
     <h2>最新ニュース・お知らせ</h2>
-    <div class="news-list" id="news-list"></div>
+    <div class="news-list" id="news-list">
+      <div class="empty">読み込み中...</div>
+    </div>
 
     <h2>話題・注目の動画</h2>
-    <div class="video-grid" id="video-grid"></div>
+    <div class="video-grid" id="video-grid">
+      <div class="empty">読み込み中...</div>
+    </div>
   </div>
 
   <script>
-    async function loadHubData() {
-      const updatedEl = document.getElementById("last-updated");
-      const newsEl = document.getElementById("news-list");
-      const videoEl = document.getElementById("video-grid");
-
+    async function loadHub() {
       try {
-        const res = await fetch(`./data/status.json?t=${Date.now()}`, { cache: "no-store" });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const res = await fetch(`./data/status.json?t=${Date.now()}`);
         const data = await res.json();
 
-        updatedEl.textContent = `最終更新: ${data.last_updated_jst || "不明"}（毎日 7:00 / 19:00 自動更新）`;
+        document.getElementById("updated-at").textContent =
+          `最終更新: ${data.updated_at || "不明"}（毎日 7:00 / 19:00 自動更新）`;
 
-        if (Array.isArray(data.news) && data.news.length > 0) {
-          newsEl.innerHTML = data.news.map(item => `
-            <a class="news-item" href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">
-              <div class="news-title">${escapeHtml(item.title)}</div>
-              ${item.published ? `<div class="news-date">${escapeHtml(item.published)}</div>` : ""}
+        const newsEl = document.getElementById("news-list");
+        const news = Array.isArray(data.news) ? data.news : [];
+        if (news.length === 0) {
+          newsEl.innerHTML = `<div class="empty">該当するニュース記事はまだありません。</div>`;
+        } else {
+          newsEl.innerHTML = news.map(item => `
+            <a class="news-card" href="${item.link}" target="_blank" rel="noopener noreferrer">
+              <div class="news-top">
+                <span>${item.source || "ニュース"}</span>
+                <span>${item.published || ""}</span>
+              </div>
+              <div class="news-title">${item.title}</div>
+              ${item.summary ? `<div class="news-summary">${item.summary}</div>` : ""}
             </a>
           `).join("");
-        } else {
-          newsEl.innerHTML = `<div class="empty">該当するニュース記事はまだありません。</div>`;
         }
 
-        if (Array.isArray(data.videos) && data.videos.length > 0) {
-          videoEl.innerHTML = data.videos.map(v => `
-            <a class="video-card" href="${escapeAttr(v.url)}" target="_blank" rel="noopener noreferrer">
-              ${v.thumbnail ? `<img src="${escapeAttr(v.thumbnail)}" alt="${escapeAttr(v.title)}" loading="lazy" />` : ""}
+        const videoEl = document.getElementById("video-grid");
+        const videos = Array.isArray(data.videos) ? data.videos : [];
+        if (videos.length === 0) {
+          videoEl.innerHTML = `<div class="empty">動画データはまだありません。</div>`;
+        } else {
+          videoEl.innerHTML = videos.map(v => `
+            <a class="video-card" href="${v.url}" target="_blank" rel="noopener noreferrer">
+              <img src="${v.thumbnail}" alt="${v.title}" loading="lazy" />
               <div class="video-body">
-                <div class="video-title">${escapeHtml(v.title)}</div>
-                <div class="video-channel">${escapeHtml(v.channel || "")}</div>
+                <div class="video-title">${v.title}</div>
+                <div class="video-channel">${v.channel || ""} ${v.published ? `・${v.published}` : ""}</div>
               </div>
             </a>
           `).join("");
-        } else {
-          videoEl.innerHTML = `<div class="empty">表示できる動画データがありません（APIキー設定や初回実行をご確認ください）。</div>`;
         }
       } catch (err) {
-        updatedEl.textContent = "最終更新: データの読み込みに失敗しました";
-        newsEl.innerHTML = `<div class="empty">status.json の取得エラー: ${escapeHtml(err.message)}</div>`;
-        videoEl.innerHTML = "";
+        document.getElementById("news-list").innerHTML =
+          `<div class="empty">データの読み込みに失敗しました。</div>`;
       }
     }
-
-    function escapeHtml(str) {
-      return String(str ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function escapeAttr(str) {
-      const s = String(str ?? "").trim();
-      if (!/^https?:\/\//i.test(s)) return "#";
-      return escapeHtml(s);
-    }
-
-    loadHubData();
+    loadHub();
   </script>
 </body>
 </html>
