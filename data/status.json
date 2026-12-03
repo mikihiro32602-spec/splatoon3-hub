@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:46 JST",
+  "updated_at": "2026-12-03 21:16 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,6 +63,34 @@
   ],
   "news": [
     {
+      "title": "「PUBG: BATTLEGROUNDS」，5対5で攻守に分かれて戦う新モード「Demolition」をPC向けに実装。IVEとの新たなコラボコンテンツも登場",
+      "link": "https://www.4gamer.net/games/348/G034868/20261203048/",
+      "source": "4Gamer",
+      "published": "2026-12-03 21:01",
+      "summary": "KRAFTONは12月2日，「PUBG:BATTLEGROUNDS」のアップデート44.2をPC版向けに配信した。ブルーゾーンリアクターの設置と解除をめぐって5対5で戦う新モード「Demolition」を実装したほか，K"
+    },
+    {
+      "title": "「リネージュM」の“神聖剣士”クラスケアで目指した役割や，伝説級防具も対象となる“魔王の祝福”リニューアルの狙いを聞いた",
+      "link": "https://www.4gamer.net/games/367/G036743/20261201027/",
+      "source": "4Gamer",
+      "published": "2026-12-03 20:00",
+      "summary": "韓国NCにて，スマートフォン向けMMORPG「リネージュM」のメディア合同インタビューが実施された。本作の日本開発チームチーム長を務めるキム・ヒョンギュ氏に，全25種のスキル刷新を行った「神聖剣士」クラスケアの狙いや「魔"
+    },
+    {
+      "title": "PS5の本体アプデ「バージョン：26.08-14.40.00」配信開始",
+      "link": "https://game.watch.impress.co.jp/docs/news/2161635.html",
+      "source": "GAME Watch",
+      "published": "2026-12-03 15:05",
+      "summary": "ソニー・インタラクティブエンタテインメントは12月3日、プレイステーション 5（PS5）のシステムソフトウェアアップデート「バージョン：26.08-14.40.00」の配信を開始した。"
+    },
+    {
+      "title": "【ぽこポケ】「ぽこ あ ポケモン」、ドローンカメラや「アイテムそうさく」など新機能を実装。12月9日配信の無料アプデにて",
+      "link": "https://game.watch.impress.co.jp/docs/news/2161571.html",
+      "source": "GAME Watch",
+      "published": "2026-12-03 12:58",
+      "summary": "ポケモンは、Nintendo Switch 2 用スローライフ・サンドボックスゲーム「ぽこ あ ポケモン（ぽこポケ）」における12月9日配信予定の無料アップデート内容を公開した。"
+    },
+    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -89,78 +117,50 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "【スプラ3】アプデ最新情報まとめ｜更新データ【スプラトゥーン3】 GameWith"
-    },
-    {
-      "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16OGZVTWZTWXU1d08zTmdBdmpCQS14VmdzTEllNVV3cUpMS2xGcXVCbHJ0VGFUNjYyQWZRZDdlTG9GQmJJR2QtUnYxNlUzZTBnOXc?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
-      "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
-    },
-    {
-      "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
-      "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
-    },
-    {
-      "title": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ - AUTOMATON",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWk42X3pvcVlueHA4S0xEUDNmd3pZTzVnSjlhdnFIdnREbVFYYU9TNnNXamhEQ3Z5UXFRYkZFc0gyQ3VHeld1WXdlY3BlU0JGb1hJSmhhT1ZvOFZjOFFGM1FSOFVXM1htTGM0Yw?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
-      "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
-    },
-    {
-      "title": "「無料アップデート終わった末期ゲームなのに」――スプラトゥーン3 Ver.12.0.0、対照的な投稿が同時に広がる - shiritomo",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JdmExaURrVC1HLWtnallNcUlielhTaDFYenhJZ19qTmVjZHV6eGpib192YXpaVks1WXFPYVFIUW5aRGt5?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
-      "summary": "「無料アップデート終わった末期ゲームなのに」――スプラトゥーン3 Ver.12.0.0、対照的な投稿が同時に広がる shiritomo"
     }
   ],
   "videos": [
     {
-      "title": "毎日投稿41日目 #スプラトゥーン3 #スプラ3 #splatoon3 #プライムシューター#ガチホコ",
-      "channel": "マルマインたなか",
-      "published": "2026-12-02",
-      "url": "https://www.youtube.com/watch?v=7xQWWQPO4rY",
-      "thumbnail": "https://i.ytimg.com/vi/7xQWWQPO4rY/hqdefault.jpg"
-    },
-    {
-      "title": "どうしてもフローを伸ばしたかった #スプラトゥーン3 #splatoon3",
+      "title": "これは昇進…なのか？ #スプラトゥーン3 #splatoon3",
       "channel": "らけな",
-      "published": "2026-12-02",
-      "url": "https://www.youtube.com/watch?v=cSNDp6mEc0k",
-      "thumbnail": "https://i.ytimg.com/vi/cSNDp6mEc0k/hqdefault.jpg"
+      "published": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=T4AJFlBxfGQ",
+      "thumbnail": "https://i.ytimg.com/vi/T4AJFlBxfGQ/hqdefault.jpg"
     },
     {
       "title": "【Xマッチ】新シーズン！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
       "channel": "しゃむねっこch",
-      "published": "2026-12-02",
-      "url": "https://www.youtube.com/watch?v=4YC6iPecxfk",
-      "thumbnail": "https://i.ytimg.com/vi/4YC6iPecxfk/hqdefault.jpg"
+      "published": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=HgIsAALT1T8",
+      "thumbnail": "https://i.ytimg.com/vi/HgIsAALT1T8/hqdefault.jpg"
     },
     {
-      "title": "見るだけで対面が変わる実践エイム練習＆解説【スプラトゥーン3】【初心者向け】",
-      "channel": "Luck/ラック",
-      "published": "2026-12-02",
-      "url": "https://www.youtube.com/watch?v=m07Pbd8dTNQ",
-      "thumbnail": "https://i.ytimg.com/vi/m07Pbd8dTNQ/hqdefault.jpg"
+      "title": "冴わたるまれがこちら #スプラトゥーン3 #スプラ #スプラ3 #splatoon3 #スプラシューター #スシ",
+      "channel": "MARE.",
+      "published": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=JtcuR3lT79w",
+      "thumbnail": "https://i.ytimg.com/vi/JtcuR3lT79w/hqdefault.jpg"
     },
     {
-      "title": "【スプラ3】スプラシューター ガチアサリ（ナンプラー遺跡）",
-      "channel": "にゅにゅにゅ",
-      "published": "2026-12-02",
-      "url": "https://www.youtube.com/watch?v=lAka6sQsxjA",
-      "thumbnail": "https://i.ytimg.com/vi/lAka6sQsxjA/hqdefault.jpg"
+      "title": "激熱試合！！お互いリードの連発で白熱ガチアサリ！！【Splatoon3】 #shorts #スプラトゥーン3 #スプラ3 #アサリ",
+      "channel": "エイト8(アイネム8)",
+      "published": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=KwrvYEP67Wo",
+      "thumbnail": "https://i.ytimg.com/vi/KwrvYEP67Wo/hqdefault.jpg"
     },
     {
-      "title": "スペースシューター使い大暴れ #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
-      "channel": "ちゃばたけちゃんねる",
-      "published": "2026-12-02",
-      "url": "https://www.youtube.com/watch?v=W0MCSzcyeCA",
-      "thumbnail": "https://i.ytimg.com/vi/W0MCSzcyeCA/hqdefault.jpg"
+      "title": "フルタイム0キルのスプラシューターの視点を見て驚愕するスキマ【スプラトゥーン3】#スプラトゥーン3",
+      "channel": "スキマ",
+      "published": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=6IkPfV4SCzI",
+      "thumbnail": "https://i.ytimg.com/vi/6IkPfV4SCzI/hqdefault.jpg"
+    },
+    {
+      "title": "いつものエイム / 試し撃ちの成果 スプラ3 52ガロンデコ ヤガラ市場 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=J0rewbfgMSA",
+      "thumbnail": "https://i.ytimg.com/vi/J0rewbfgMSA/hqdefault.jpg"
     }
   ]
 }
