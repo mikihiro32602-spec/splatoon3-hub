@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 21:16 JST",
+  "updated_at": "2026-12-04 08:33 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,18 +63,18 @@
   ],
   "news": [
     {
+      "title": "「inZOI」，アイドルとしてのキャリアを歩めるアップデート“v0.12.0”を配信。選曲から振り付けまで，自由に公演を作れる新DLCも登場",
+      "link": "https://www.4gamer.net/games/754/G075492/20261203051/",
+      "source": "4Gamer",
+      "published": "2026-12-03 22:47",
+      "summary": "KRAFTONは2026年12月2日，ライフシミュレーションゲーム「inZOI」に新要素を追加するアップデート“v0.12.0”を配信し，DLC「inZOI:スポットライト」をリリースした。本編ではアイドルのキャリアが拡"
+    },
+    {
       "title": "「PUBG: BATTLEGROUNDS」，5対5で攻守に分かれて戦う新モード「Demolition」をPC向けに実装。IVEとの新たなコラボコンテンツも登場",
       "link": "https://www.4gamer.net/games/348/G034868/20261203048/",
       "source": "4Gamer",
       "published": "2026-12-03 21:01",
       "summary": "KRAFTONは12月2日，「PUBG:BATTLEGROUNDS」のアップデート44.2をPC版向けに配信した。ブルーゾーンリアクターの設置と解除をめぐって5対5で戦う新モード「Demolition」を実装したほか，K"
-    },
-    {
-      "title": "「リネージュM」の“神聖剣士”クラスケアで目指した役割や，伝説級防具も対象となる“魔王の祝福”リニューアルの狙いを聞いた",
-      "link": "https://www.4gamer.net/games/367/G036743/20261201027/",
-      "source": "4Gamer",
-      "published": "2026-12-03 20:00",
-      "summary": "韓国NCにて，スマートフォン向けMMORPG「リネージュM」のメディア合同インタビューが実施された。本作の日本開発チームチーム長を務めるキム・ヒョンギュ氏に，全25種のスキル刷新を行った「神聖剣士」クラスケアの狙いや「魔"
     },
     {
       "title": "PS5の本体アプデ「バージョン：26.08-14.40.00」配信開始",
@@ -121,6 +121,20 @@
   ],
   "videos": [
     {
+      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
+      "channel": "ぷーの実況がむしゃらスプラトゥーン",
+      "published": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=f_snLulF3m4",
+      "thumbnail": "https://i.ytimg.com/vi/f_snLulF3m4/hqdefault.jpg"
+    },
+    {
+      "title": "【Xマッチ】新シーズンも頑張る！今度こそXP23いきたい！ZAP頑張る！！逃げるな修行だ！！計測から～！ 雑談歓迎！見守ってくれると嬉しい！19時からオープン予定！同時配信【スプラトゥーン3】",
+      "channel": "ほやちゃん!!",
+      "published": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=Eh0BgXsCTqg",
+      "thumbnail": "https://i.ytimg.com/vi/Eh0BgXsCTqg/hqdefault.jpg"
+    },
+    {
       "title": "これは昇進…なのか？ #スプラトゥーン3 #splatoon3",
       "channel": "らけな",
       "published": "2026-12-03",
@@ -147,20 +161,6 @@
       "published": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=KwrvYEP67Wo",
       "thumbnail": "https://i.ytimg.com/vi/KwrvYEP67Wo/hqdefault.jpg"
-    },
-    {
-      "title": "フルタイム0キルのスプラシューターの視点を見て驚愕するスキマ【スプラトゥーン3】#スプラトゥーン3",
-      "channel": "スキマ",
-      "published": "2026-12-03",
-      "url": "https://www.youtube.com/watch?v=6IkPfV4SCzI",
-      "thumbnail": "https://i.ytimg.com/vi/6IkPfV4SCzI/hqdefault.jpg"
-    },
-    {
-      "title": "いつものエイム / 試し撃ちの成果 スプラ3 52ガロンデコ ヤガラ市場 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
-      "channel": "むふれ チャージャー克服ちゃんねる",
-      "published": "2026-12-03",
-      "url": "https://www.youtube.com/watch?v=J0rewbfgMSA",
-      "thumbnail": "https://i.ytimg.com/vi/J0rewbfgMSA/hqdefault.jpg"
     }
   ]
 }
