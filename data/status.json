@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 07:46 JST",
+  "updated_at": "2026-12-05 19:51 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,27 +63,6 @@
   ],
   "news": [
     {
-      "title": "「原神」Ver.7.3「彼女が愛する世界」が12月16日にリリース。テイワット終局の戦いが幕を開け，氷の女皇もプレイアブル化",
-      "link": "https://www.4gamer.net/games/486/G048621/20261204075/",
-      "source": "4Gamer",
-      "published": "2026-12-05 00:00",
-      "summary": "HoYoverseは，オープンワールドRPG「原神」のVer.7.3「彼女が愛する世界」を12月16日にリリースすると発表した。「原神・テイワット編」のクライマックスを飾る魔神任務が開放されるほか，新たなプレイアブルキャ"
-    },
-    {
-      "title": "「チェンクロ」，“未来への導標「レジスタンス首領」フェス”を開催",
-      "link": "https://www.4gamer.net/games/223/G022384/20261204064/",
-      "source": "4Gamer",
-      "published": "2026-12-04 20:57",
-      "summary": ""
-    },
-    {
-      "title": "「ソニックレーシング クロスワールド」，コラボイベント「復刻 初音ミクフェスタ」を開催",
-      "link": "https://www.4gamer.net/games/882/G088214/20261204053/",
-      "source": "4Gamer",
-      "published": "2026-12-04 20:27",
-      "summary": ""
-    },
-    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -115,52 +94,73 @@
       "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
+      "published": "2026-11-18 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
+    },
+    {
+      "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16OGZVTWZTWXU1d08zTmdBdmpCQS14VmdzTEllNVV3cUpMS2xGcXVCbHJ0VGFUNjYyQWZRZDdlTG9GQmJJR2QtUnYxNlUzZTBnOXc?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-18 17:00",
+      "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
+    },
+    {
+      "title": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ - AUTOMATON",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWk42X3pvcVlueHA4S0xEUDNmd3pZTzVnSjlhdnFIdnREbVFYYU9TNnNXamhEQ3Z5UXFRYkZFc0gyQ3VHeld1WXdlY3BlU0JGb1hJSmhhT1ZvOFZjOFFGM1FSOFVXM1htTGM0Yw?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
+    },
+    {
+      "title": "「無料アップデート終わった末期ゲームなのに」――スプラトゥーン3 Ver.12.0.0、対照的な投稿が同時に広がる - shiritomo",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JdmExaURrVC1HLWtnallNcUlielhTaDFYenhJZ19qTmVjZHV6eGpib192YXpaVks1WXFPYVFIUW5aRGt5?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-18 17:00",
+      "summary": "「無料アップデート終わった末期ゲームなのに」――スプラトゥーン3 Ver.12.0.0、対照的な投稿が同時に広がる shiritomo"
     }
   ],
   "videos": [
     {
-      "title": "早くデュオやりたい！最高XP24おじさんの義務バンカラ 配信725回目 #スプラトゥーン3 #ゲーム実況",
-      "channel": "ottoのスプラとポケモン",
-      "published": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=8ewX20TI-SM",
-      "thumbnail": "https://i.ytimg.com/vi/8ewX20TI-SM/hqdefault.jpg"
+      "title": "すしスシ寿司🍣 #スプラトゥーン3 #スプラシューター",
+      "channel": "ルカ",
+      "published": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=Otc7YdPY6K4",
+      "thumbnail": "https://i.ytimg.com/vi/Otc7YdPY6K4/hqdefault.jpg"
     },
     {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=f_snLulF3m4",
-      "thumbnail": "https://i.ytimg.com/vi/f_snLulF3m4/hqdefault.jpg"
+      "title": "スプラトゥーン3 中年おじさん 自分で自分をコーチング 261205_6 S245p→173p その1",
+      "channel": "スプラトゥーンおじさん",
+      "published": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=wDyJLFc1aD0",
+      "thumbnail": "https://i.ytimg.com/vi/wDyJLFc1aD0/hqdefault.jpg"
     },
     {
-      "title": "ウルトラショット最高！！ #スプラトゥーン3 #スプラ3 #スプラシューター #ウルトラショット #打開 #ガチヤグラ",
-      "channel": "きそがわ_",
-      "published": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=UR6lBqx7RMs",
-      "thumbnail": "https://i.ytimg.com/vi/UR6lBqx7RMs/hqdefault.jpg"
+      "title": "寿司ぢから / 寿司万能 スプラ3 スプラシューター 海女美術大学 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=kEb0EMFoYYI",
+      "thumbnail": "https://i.ytimg.com/vi/kEb0EMFoYYI/hqdefault.jpg"
     },
     {
-      "title": "【Xマッチ】やっと！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
-      "channel": "しゃむねっこch",
-      "published": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=9mRqjc-Y5ms",
-      "thumbnail": "https://i.ytimg.com/vi/9mRqjc-Y5ms/hqdefault.jpg"
+      "title": "アツアツのウルショがこちら… #スプラトゥーン3 #スプラ3 #splatoon3 #スプラ #スプラシューター #スシ#ウルトラショット",
+      "channel": "MARE.",
+      "published": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=x7eetrAzUUY",
+      "thumbnail": "https://i.ytimg.com/vi/x7eetrAzUUY/hqdefault.jpg"
     },
     {
-      "title": "ワンチャージ４キルWIPEOUT #スプラトゥーン3 #splatoon3",
-      "channel": "らけな",
-      "published": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=PjV1V9sccb8",
-      "thumbnail": "https://i.ytimg.com/vi/PjV1V9sccb8/hqdefault.jpg"
+      "title": "弾をかわしながら連続キル【スプラトゥーン3】 #splatoon3 #スプラ3 #スプラトゥーン3",
+      "channel": "Luck/ラック",
+      "published": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=WTGlW_VHPPA",
+      "thumbnail": "https://i.ytimg.com/vi/WTGlW_VHPPA/hqdefault.jpg"
     },
     {
-      "title": "【参加型スプラ３】初見さん大歓迎！☀今日も今日とて朝活スプラ！！！！！ #配信 #生配信 #ライブ配信 #ゲーム配信 #参加型 #スプラトゥーン3 #スプラ3 #splatoon3",
-      "channel": "なっしー",
-      "published": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=yJlnoQYHjmM",
-      "thumbnail": "https://i.ytimg.com/vi/yJlnoQYHjmM/hqdefault.jpg"
+      "title": "スプラトゥーン3 中年おじさん 自分で自分をコーチング 2261205_4 S-1p→245p その2",
+      "channel": "スプラトゥーンおじさん",
+      "published": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=URffsORDoy4",
+      "thumbnail": "https://i.ytimg.com/vi/URffsORDoy4/hqdefault.jpg"
     }
   ]
 }
