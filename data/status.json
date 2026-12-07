@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 07:36 JST",
+  "updated_at": "2026-12-07 20:09 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,13 +63,6 @@
   ],
   "news": [
     {
-      "title": "「グランツーリスモ7」は，増え続けるプレイヤーに向けてコンテンツを提供し続ける。山内一典氏が語る大型アップデート「Spec IV」，そしてワールドシリーズの意義",
-      "link": "https://www.4gamer.net/games/512/G051215/20261206008/",
-      "source": "4Gamer",
-      "published": "2026-12-06 14:13",
-      "summary": "「グランツーリスモワールドシリーズ2026ワールドファイナル-東京」にて行われた「グランツーリスモ」シリーズのプロデューサーを務める山内一典氏へのメディア合同インタビューの模様をお届けする。"
-    },
-    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -117,50 +110,57 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
+    },
+    {
+      "title": "『スプラトゥーン3』ギアパワーのかけら（全14種類、各100個）などがプレゼント！ - 電撃オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DRlJ5c0xYSWZSOTY4aFMzcGw4VFVIQlhBSFBMNEl3Mkdld1k1XzV4VjlZeXhCQXhOSGp3SG95NEQ1VUdBel9UNmJDeXZFWGV1cjQ1SG5zUjh2UQ?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "『スプラトゥーン3』ギアパワーのかけら（全14種類、各100個）などがプレゼント！ 電撃オンライン"
     }
   ],
   "videos": [
     {
-      "title": "【第5回】🍐参加型スプラ3梨杯プラべ！初見さん大歓迎！独自のルールで遊び尽くさなイカ？ #配信 #生配信 #ライブ配信 #ゲーム配信 #参加型 #スプラトゥーン3 #スプラ3 #splatoon3",
-      "channel": "なっしー",
-      "published": "2026-12-06",
-      "url": "https://www.youtube.com/watch?v=POWKMu4qq6Y",
-      "thumbnail": "https://i.ytimg.com/vi/POWKMu4qq6Y/hqdefault.jpg"
+      "title": "たまには後衛を味見 #スプラトゥーン3 #splatoon3",
+      "channel": "らけな",
+      "published": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=BhvI7zuFTGk",
+      "thumbnail": "https://i.ytimg.com/vi/BhvI7zuFTGk/hqdefault.jpg"
     },
     {
-      "title": "よお【XP2765】【スプラシューター】【スプラトゥーン３】",
-      "channel": "てち",
-      "published": "2026-12-06",
-      "url": "https://www.youtube.com/watch?v=Z4uLWOLJeWg",
-      "thumbnail": "https://i.ytimg.com/vi/Z4uLWOLJeWg/hqdefault.jpg"
+      "title": "スプラシューター持ち武器にします！ #スプラトゥーン3 スプラシューター",
+      "channel": "ツッキー",
+      "published": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=WLKbAHjb0Tc",
+      "thumbnail": "https://i.ytimg.com/vi/WLKbAHjb0Tc/hqdefault.jpg"
     },
     {
-      "title": "【参加型スプラ３】初見さん大歓迎！☀今日も今日とて朝活スプラ！！！！！ #配信 #生配信 #ライブ配信 #ゲーム配信 #参加型 #スプラトゥーン3 #スプラ3 #splatoon3",
-      "channel": "なっしー",
-      "published": "2026-12-06",
-      "url": "https://www.youtube.com/watch?v=l1ybYYavNew",
-      "thumbnail": "https://i.ytimg.com/vi/l1ybYYavNew/hqdefault.jpg"
+      "title": "昇格への道は長い #スプラトゥーン3 #スプラ3 #スプラ #splatoon3 #スプラシューター #スシ",
+      "channel": "MARE.",
+      "published": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=98Ffb68Gssw",
+      "thumbnail": "https://i.ytimg.com/vi/98Ffb68Gssw/hqdefault.jpg"
     },
     {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ→21:00～まよよ杯練習！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-06",
-      "url": "https://www.youtube.com/watch?v=rMxOWt4t38U",
-      "thumbnail": "https://i.ytimg.com/vi/rMxOWt4t38U/hqdefault.jpg"
+      "title": "すごいくる / 入れ食い スプラ3 ヒッセンASH マサバ海峡大橋 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=67YhaSQ2oqE",
+      "thumbnail": "https://i.ytimg.com/vi/67YhaSQ2oqE/hqdefault.jpg"
     },
     {
-      "title": "しーへー杯 練習 ごめんな友よ【Splatoon3】",
-      "channel": "がうがうちゃんねる(がうる)",
-      "published": "2026-12-06",
-      "url": "https://www.youtube.com/watch?v=uINWkdzbFCY",
-      "thumbnail": "https://i.ytimg.com/vi/uINWkdzbFCY/hqdefault.jpg"
+      "title": "イカフローが止まらないブキがコチラw #スプラトゥーン3 #スプラ3 #スプラシューター #shorts",
+      "channel": "とらまる",
+      "published": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=F_3fpKNEdH8",
+      "thumbnail": "https://i.ytimg.com/vi/F_3fpKNEdH8/hqdefault.jpg"
     },
     {
-      "title": "【Xマッチ】夏やん！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
-      "channel": "しゃむねっこch",
-      "published": "2026-12-06",
-      "url": "https://www.youtube.com/watch?v=s5zRQ4APVoE",
-      "thumbnail": "https://i.ytimg.com/vi/s5zRQ4APVoE/hqdefault.jpg"
+      "title": "Switchから聞いたことない音鳴ってビビった【Splatoon3】",
+      "channel": "もにか(MonIKA)",
+      "published": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=vW6MBL2OPyA",
+      "thumbnail": "https://i.ytimg.com/vi/vW6MBL2OPyA/hqdefault.jpg"
     }
   ]
 }
