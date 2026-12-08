@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 19:56 JST",
+  "updated_at": "2026-12-09 07:47 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,6 +63,20 @@
   ],
   "news": [
     {
+      "title": "「Warframe」最大のアップデートはハードボイルド探偵+サイバーパンク。愛犬とともに汚濁の都市を行き，鉄拳とカードで悪を粉砕せよ",
+      "link": "https://www.4gamer.net/games/172/G017216/20261207020/",
+      "source": "4Gamer",
+      "published": "2026-12-09 00:00",
+      "summary": "アクションRPG「Warframe」で，2026年12月10日の午前1時に史上最大規模のアップデート「Warframe:Tau」が実装される。黒い雨が降る新星系Tauの都市を，探偵WARFRAME「Brysko」と相棒の"
+    },
+    {
+      "title": "「Gunfire Reborn」，第5幕を追加する無料アップデートを配信。新ヒーロー2名や新武器を含むDLCも登場",
+      "link": "https://www.4gamer.net/games/524/G052466/20261208052/",
+      "source": "4Gamer",
+      "published": "2026-12-08 21:17",
+      "summary": "DuoyiGamesは本日（2026年12月8日），ローグライトFPS「GunfireReborn」のシーズン9「玄符造化」のアップデートを配信するとともに，新たなDLC「月海弦音」をリリースした。アップデートでは第5幕"
+    },
+    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -77,18 +91,18 @@
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
     },
     {
-      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-27 17:00",
-      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
-    },
-    {
       "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
+    },
+    {
+      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-27 17:00",
+      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
     },
     {
       "title": "【スプラ3】アプデ最新情報まとめ｜更新データ【スプラトゥーン3】 - GameWith",
@@ -103,23 +117,30 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
-    },
-    {
-      "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16OGZVTWZTWXU1d08zTmdBdmpCQS14VmdzTEllNVV3cUpMS2xGcXVCbHJ0VGFUNjYyQWZRZDdlTG9GQmJJR2QtUnYxNlUzZTBnOXc?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
-      "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
-    },
-    {
-      "title": "『スプラトゥーン3』ギアパワーのかけら（全14種類、各100個）などがプレゼント！ - 電撃オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DRlJ5c0xYSWZSOTY4aFMzcGw4VFVIQlhBSFBMNEl3Mkdld1k1XzV4VjlZeXhCQXhOSGp3SG95NEQ1VUdBel9UNmJDeXZFWGV1cjQ1SG5zUjh2UQ?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
-      "summary": "『スプラトゥーン3』ギアパワーのかけら（全14種類、各100個）などがプレゼント！ 電撃オンライン"
     }
   ],
   "videos": [
+    {
+      "title": "一人で耐えまくるスシコラ【スプラトゥーン3】 #splatoon3 #スプラ3 #スプラトゥーン3",
+      "channel": "Luck/ラック",
+      "published": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=-sHMvDLPoiQ",
+      "thumbnail": "https://i.ytimg.com/vi/-sHMvDLPoiQ/hqdefault.jpg"
+    },
+    {
+      "title": "【スプラ】 久々過ぎて義務バンカラスタート",
+      "channel": "しらまるch [スプラ配信]",
+      "published": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=tgGJ-kU86x4",
+      "thumbnail": "https://i.ytimg.com/vi/tgGJ-kU86x4/hqdefault.jpg"
+    },
+    {
+      "title": "これが勝利の味 #スプラトゥーン3 #splatoon3",
+      "channel": "らけな",
+      "published": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=HV4M--hh150",
+      "thumbnail": "https://i.ytimg.com/vi/HV4M--hh150/hqdefault.jpg"
+    },
     {
       "title": "スプラシューターで連キル！(184) #スプラトゥーン3 #splatoon3 #スプラ3 #スプラシューター #ウルトラショット",
       "channel": "りくねこぉ",
@@ -140,27 +161,6 @@
       "published": "2026-12-08",
       "url": "https://www.youtube.com/watch?v=dQSop-lRGks",
       "thumbnail": "https://i.ytimg.com/vi/dQSop-lRGks/hqdefault.jpg"
-    },
-    {
-      "title": "このカウント差から入れる保険ありますか？ #スプラトゥーン3 #スプラ3 #スプラシューター",
-      "channel": "わいちょ",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=OFm-1vw4bWk",
-      "thumbnail": "https://i.ytimg.com/vi/OFm-1vw4bWk/hqdefault.jpg"
-    },
-    {
-      "title": "【スプラ3】30キル達成！！スプラシューターの立ち回りがハマった試合が楽しすぎたｗ【ガチエリア】#スプラトゥーン3 #スプラ3 #30キル #スプラシューター #ガチエリア",
-      "channel": "るうまる。CHANNEL",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=ceYSto3XfLw",
-      "thumbnail": "https://i.ytimg.com/vi/ceYSto3XfLw/hqdefault.jpg"
-    },
-    {
-      "title": "キル集真似してみた#スプラ#スプラトューン3 #スプラキル集#スプラシューター#スプラシューターキル集",
-      "channel": "Vt-rink-さくら",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=oCrA9mG4dxg",
-      "thumbnail": "https://i.ytimg.com/vi/oCrA9mG4dxg/hqdefault.jpg"
     }
   ]
 }
