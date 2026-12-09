@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 08:06 JST",
+  "updated_at": "2026-12-09 20:39 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,18 +63,25 @@
   ],
   "news": [
     {
-      "title": "「Warframe」最大のアップデートはハードボイルド探偵+サイバーパンク。愛犬とともに汚濁の都市を行き，鉄拳とカードで悪を粉砕せよ",
-      "link": "https://www.4gamer.net/games/172/G017216/20261207020/",
+      "title": "「NGS ver.2」，ACスクラッチ「ジョイフルホリデーズ'26」を追加",
+      "link": "https://www.4gamer.net/games/521/G052100/20261209046/",
       "source": "4Gamer",
-      "published": "2026-12-09 00:00",
-      "summary": "アクションRPG「Warframe」で，2026年12月10日の午前1時に史上最大規模のアップデート「Warframe:Tau」が実装される。黒い雨が降る新星系Tauの都市を，探偵WARFRAME「Brysko」と相棒の"
+      "published": "2026-12-09 19:35",
+      "summary": ""
     },
     {
-      "title": "「Gunfire Reborn」，第5幕を追加する無料アップデートを配信。新ヒーロー2名や新武器を含むDLCも登場",
-      "link": "https://www.4gamer.net/games/524/G052466/20261208052/",
+      "title": "「Farming Simulator 25」，無料コンテンツアップデート第8弾を配信",
+      "link": "https://www.4gamer.net/games/813/G081325/20261209043/",
       "source": "4Gamer",
-      "published": "2026-12-08 21:17",
-      "summary": "DuoyiGamesは本日（2026年12月8日），ローグライトFPS「GunfireReborn」のシーズン9「玄符造化」のアップデートを配信するとともに，新たなDLC「月海弦音」をリリースした。アップデートでは第5幕"
+      "published": "2026-12-09 19:26",
+      "summary": ""
+    },
+    {
+      "title": "「ゼルダの伝説 ティアキン」で新たな更新データ「Ver.1.5.0」が配信開始",
+      "link": "https://game.watch.impress.co.jp/docs/news/2163098.html",
+      "source": "GAME Watch",
+      "published": "2026-12-09 11:06",
+      "summary": "任天堂は12月9日、Nintendo Switch用アクションアドベンチャー「ゼルダの伝説 ティアーズ オブ ザ キングダム」において、更新データ「Ver.1.5.0」の配信を開始した。"
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -110,57 +117,50 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "【スプラ3】アプデ最新情報まとめ｜更新データ【スプラトゥーン3】 GameWith"
-    },
-    {
-      "title": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ - AUTOMATON",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWk42X3pvcVlueHA4S0xEUDNmd3pZTzVnSjlhdnFIdnREbVFYYU9TNnNXamhEQ3Z5UXFRYkZFc0gyQ3VHeld1WXdlY3BlU0JGb1hJSmhhT1ZvOFZjOFFGM1FSOFVXM1htTGM0Yw?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
-      "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
     }
   ],
   "videos": [
     {
-      "title": "一人で耐えまくるスシコラ【スプラトゥーン3】 #splatoon3 #スプラ3 #スプラトゥーン3",
-      "channel": "Luck/ラック",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=-sHMvDLPoiQ",
-      "thumbnail": "https://i.ytimg.com/vi/-sHMvDLPoiQ/hqdefault.jpg"
+      "title": "【Xマッチ】おはよ～！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
+      "channel": "しゃむねっこch",
+      "published": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=cy0-nwyU0fQ",
+      "thumbnail": "https://i.ytimg.com/vi/cy0-nwyU0fQ/hqdefault.jpg"
     },
     {
-      "title": "【スプラ】 久々過ぎて義務バンカラスタート",
-      "channel": "しらまるch [スプラ配信]",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=tgGJ-kU86x4",
-      "thumbnail": "https://i.ytimg.com/vi/tgGJ-kU86x4/hqdefault.jpg"
-    },
-    {
-      "title": "これが勝利の味 #スプラトゥーン3 #splatoon3",
+      "title": "ハンコのお陰で仕事あり!! #スプラトゥーン3 #splatoon3",
       "channel": "らけな",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=HV4M--hh150",
-      "thumbnail": "https://i.ytimg.com/vi/HV4M--hh150/hqdefault.jpg"
+      "published": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=QedBKaJ8E1g",
+      "thumbnail": "https://i.ytimg.com/vi/QedBKaJ8E1g/hqdefault.jpg"
     },
     {
-      "title": "スプラシューターで連キル！(184) #スプラトゥーン3 #splatoon3 #スプラ3 #スプラシューター #ウルトラショット",
-      "channel": "りくねこぉ",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=GIEWWoX6IrU",
-      "thumbnail": "https://i.ytimg.com/vi/GIEWWoX6IrU/hqdefault.jpg"
-    },
-    {
-      "title": "視聴者に甘やかされてるまれ #スプラトゥーン3 #スプラ3 #スプラ #splatoon3 #スプラシューター #スシ",
+      "title": "ここはどこ？！ #スプラトゥーン3 #スプラ #スプラ3 #splatoon3 #スプラシューター #スシ",
       "channel": "MARE.",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=Xwry_tiaZwM",
-      "thumbnail": "https://i.ytimg.com/vi/Xwry_tiaZwM/hqdefault.jpg"
+      "published": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=EMPbLn7yrMY",
+      "thumbnail": "https://i.ytimg.com/vi/EMPbLn7yrMY/hqdefault.jpg"
     },
     {
-      "title": "スペースシューター最高の瞬間 #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
+      "title": "ガチアサリ最高の瞬間 #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
       "channel": "ちゃばたけちゃんねる",
-      "published": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=dQSop-lRGks",
-      "thumbnail": "https://i.ytimg.com/vi/dQSop-lRGks/hqdefault.jpg"
+      "published": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=BJpOom9FpuA",
+      "thumbnail": "https://i.ytimg.com/vi/BJpOom9FpuA/hqdefault.jpg"
+    },
+    {
+      "title": "【Splatoon3】アサリでも格好つかない…# #スプラトゥーン3 #splatoon #スプラ3 #splatoon3 #かっこいいキル集 #ガチアサリ #スプラシューターコラボ #スシコラ",
+      "channel": "しらぬん",
+      "published": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=x104r6cgr_Y",
+      "thumbnail": "https://i.ytimg.com/vi/x104r6cgr_Y/hqdefault.jpg"
+    },
+    {
+      "title": "子供3人から「ママ弱すぎて一緒にやりたくない」と言われた母親をコーチング【Splatoon3】",
+      "channel": "ねっぴー",
+      "published": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=5OR3L8moe9I",
+      "thumbnail": "https://i.ytimg.com/vi/5OR3L8moe9I/hqdefault.jpg"
     }
   ]
 }
