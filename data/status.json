@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:58 JST",
+  "updated_at": "2026-12-10 20:39 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,39 +63,25 @@
   ],
   "news": [
     {
-      "title": "「NTE」Ver.1.6「緋き願いの終曲」予告番組まとめ。「ニーシャ」「エリ」が登場。続くVer.2.0では4エリアの特大拡張。グーヘロス島舞台の新章，新キャラ8名チラ見せ",
-      "link": "https://www.4gamer.net/games/817/G081722/20261209053/",
+      "title": "「ROB RUN」にソロモードが登場。警官の増加や指名手配の条件緩和といったバランス調整も",
+      "link": "https://www.4gamer.net/games/066/G106604/20261210046/",
       "source": "4Gamer",
-      "published": "2026-12-09 21:39",
-      "summary": "「NTE:NevernesstoEverness」のVer.1.6「緋き願いの終曲」予告番組が本日配信された。遊園地「プカランド」を舞台に，前後半で新Sキャラクター「ニーシャ」と「エリ」が登場。Ver.2.0のチラ見せも"
+      "published": "2026-12-10 20:36",
+      "summary": "Kefirは本日（2026年12月10日），Steamで早期アクセスを実施中のオンラインPvPクライムアクション「ROBRUN」にソロモードの追加などを行うアップデートを配信した。また，警官の増加や指名手配の条件緩和とい"
     },
     {
-      "title": "「Assetto Corsa EVO」，大型アップデート「Version 0.10」を配信。ニュルブルクリンク周辺を自由に走行できる「フリーローム」を実装",
-      "link": "https://www.4gamer.net/games/813/G081347/20261209055/",
+      "title": "「Warhammer Survivors」，大型アップデート第1弾の無料配信を開始。4人のプレイアブルキャラクターと10種類の武器が新たに登場",
+      "link": "https://www.4gamer.net/games/997/G099766/20261210029/",
       "source": "4Gamer",
-      "published": "2026-12-09 21:19",
-      "summary": "505GamesとKUNOSSimulazioniは本日，レーシングシミュレーション「AssettoCorsaEVO」の大型アップデート「Version0.10」を配信した。ニュルブルクリンク周辺を自由に走行できる「フリ"
+      "published": "2026-12-10 18:16",
+      "summary": "AurochDigitalは，ローグライトアクション「WarhammerSurvivors」の大型アップデート第1弾「FreeUpdate1」の無料配信を開始した。新たなプレイアブルキャラクター4人と，進化形を含む10種"
     },
     {
-      "title": "大乱戦マルチプレイゴルフゲーム「Super Battle Golf」，大型無料アップデート「マグマ王国」の配信を開始",
-      "link": "https://www.4gamer.net/games/985/G098506/20261209040/",
-      "source": "4Gamer",
-      "published": "2026-12-09 20:58",
-      "summary": "デベロッパのBrimstoneとパブリッシャのOroInteractiveは本日（2026年12月9日），PCゲーム「SuperBattleGolf」の大型無料アップデート「マグマ王国」の配信を開始した。新エリア「マグマ"
-    },
-    {
-      "title": "「NGS ver.2」，ACスクラッチ「ジョイフルホリデーズ'26」を追加",
-      "link": "https://www.4gamer.net/games/521/G052100/20261209046/",
-      "source": "4Gamer",
-      "published": "2026-12-09 19:35",
-      "summary": ""
-    },
-    {
-      "title": "「Farming Simulator 25」，無料コンテンツアップデート第8弾を配信",
-      "link": "https://www.4gamer.net/games/813/G081325/20261209043/",
-      "source": "4Gamer",
-      "published": "2026-12-09 19:26",
-      "summary": ""
+      "title": "「GT7」で新たに「ドリフトチャレンジ」が登場！7台の追加収録を含むアップデート（1.73）が配信大型アプデ「Spec IV」第2弾",
+      "link": "https://game.watch.impress.co.jp/docs/news/2163482.html",
+      "source": "GAME Watch",
+      "published": "2026-12-10 11:11",
+      "summary": "ソニー・インタラクティブエンタテインメントは、プレイステーション 5/プレイステーション 4用レース「グランツーリスモ７」において、アップデート（1.73）を12月10日15時に配信する。"
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -112,55 +98,69 @@
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
     },
     {
+      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-27 17:00",
+      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
+    },
+    {
       "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
+    },
+    {
+      "title": "【スプラ3】アプデ最新情報まとめ｜更新データ【スプラトゥーン3】 - GameWith",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TWWJ5dlYzV2JYdEh6Q1RpbUoweVRHb3VUbU1lbjFQeXJkMC1MTWNWbG1UZ212Q3BPeGlYX0R1WVRYMl96cUs2MFRlMzk?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "【スプラ3】アプデ最新情報まとめ｜更新データ【スプラトゥーン3】 GameWith"
     }
   ],
   "videos": [
     {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-09",
-      "url": "https://www.youtube.com/watch?v=Zxp0BfmLZ_Q",
-      "thumbnail": "https://i.ytimg.com/vi/Zxp0BfmLZ_Q/hqdefault.jpg"
+      "title": "スプラシューターで連キル！(185) #スプラトゥーン3 #splatoon3 #スプラ3 #スプラシューター #ウルトラショット",
+      "channel": "りくねこぉ",
+      "published": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=aUgRujZ4Ayw",
+      "thumbnail": "https://i.ytimg.com/vi/aUgRujZ4Ayw/hqdefault.jpg"
     },
     {
-      "title": "スシコラ最強の1分間【スプラトゥーン3】 #splatoon3 #スプラ3 #スプラトゥーン3 #shorts",
-      "channel": "Luck/ラック",
-      "published": "2026-12-09",
-      "url": "https://www.youtube.com/watch?v=nA3uageWAeg",
-      "thumbnail": "https://i.ytimg.com/vi/nA3uageWAeg/hqdefault.jpg"
+      "title": "新しいトレーナーを破壊するスパ #スプラトゥーン3 #splatoon3",
+      "channel": "らけな",
+      "published": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=jQUZYaeQaVM",
+      "thumbnail": "https://i.ytimg.com/vi/jQUZYaeQaVM/hqdefault.jpg"
     },
     {
-      "title": "【#スプラ3】参加型プラベ ガチヤグラ【初見さんも大歓迎】8人×3試合 スシZAPシャプマたまにエクス練習中！たくさん募集中！！ #vtuber #あかつきベリル #splatoon3",
-      "channel": "あかつきベリル.ch🐾",
-      "published": "2026-12-09",
-      "url": "https://www.youtube.com/watch?v=MuttcWiFX4c",
-      "thumbnail": "https://i.ytimg.com/vi/MuttcWiFX4c/hqdefault.jpg"
+      "title": "【破壊】初動決まるとキマる #shorts",
+      "channel": "KuRoのクリップ博物館",
+      "published": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=SzKgQZzXoHI",
+      "thumbnail": "https://i.ytimg.com/vi/SzKgQZzXoHI/hqdefault.jpg"
     },
     {
-      "title": "◉スプラトゥーン3 2026 春【 Fresh Season 】シューターで頑張る 楽しんで練習X★🫟 #27 2026年5月5日 #スプラトゥーン3 #splatoon3 #スプラ3",
-      "channel": "HAKILOLI.",
-      "published": "2026-12-09",
-      "url": "https://www.youtube.com/watch?v=fauc4yEJ070",
-      "thumbnail": "https://i.ytimg.com/vi/fauc4yEJ070/hqdefault.jpg"
+      "title": "ウルショde脳汁 #スプラトゥーン3 #スプラ3 #スプラ #splatoon3 #スプラシューター #スシ",
+      "channel": "MARE.",
+      "published": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=8XqSQSg2qpA",
+      "thumbnail": "https://i.ytimg.com/vi/8XqSQSg2qpA/hqdefault.jpg"
     },
     {
-      "title": "【#スプラ3】カジイのスプラ配信【#Splatoon3】 友人のアドバイスしてもらいました、今日は落ち着いて頑張る！",
-      "channel": "カジィch",
-      "published": "2026-12-09",
-      "url": "https://www.youtube.com/watch?v=akOBqN4ySLA",
-      "thumbnail": "https://i.ytimg.com/vi/akOBqN4ySLA/hqdefault.jpg"
+      "title": "今日も今日とて最強です！机の下でガッツポーズ！ #スプラトゥーン3 #スプラ3 #スプラシューター #ウルトラショット",
+      "channel": "わいちょ",
+      "published": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=HM_GGYMOUUc",
+      "thumbnail": "https://i.ytimg.com/vi/HM_GGYMOUUc/hqdefault.jpg"
     },
     {
-      "title": "【Xマッチ】おはよ～！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
-      "channel": "しゃむねっこch",
-      "published": "2026-12-09",
-      "url": "https://www.youtube.com/watch?v=cy0-nwyU0fQ",
-      "thumbnail": "https://i.ytimg.com/vi/cy0-nwyU0fQ/hqdefault.jpg"
+      "title": "気合だけ / ラクト苦行377回 スプラ3 LACT-450MILK ナメロウ金属 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=XsgYY_XIqFo",
+      "thumbnail": "https://i.ytimg.com/vi/XsgYY_XIqFo/hqdefault.jpg"
     }
   ]
 }
