@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 20:52 JST",
+  "updated_at": "2026-12-15 08:06 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,6 +63,13 @@
   ],
   "news": [
     {
+      "title": "「マーベル闘魂」，対戦バランスを調整するアップデートを配信。ランクマッチとカジュアルマッチでは，負けた側が次のステージを選択可能に",
+      "link": "https://www.4gamer.net/games/916/G091618/20261214042/",
+      "source": "4Gamer",
+      "published": "2026-12-14 21:57",
+      "summary": "ソニー・インタラクティブエンタテインメントは本日（2026年12月14日），対戦格闘ゲーム「MARVELTōkon:FightingSouls」でアップデートを配信し，11人のキャラクターのバーティカルアシストを調整した"
+    },
+    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -87,7 +94,7 @@
       "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
+      "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     },
     {
@@ -105,13 +112,6 @@
       "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
     },
     {
-      "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
-      "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
-    },
-    {
       "title": "『スプラトゥーン3』のXマッチにフレンドと2人1組で参加可能に。アップデートVer.12.0.0が11月18日配信 - 電ファミニコゲーマー",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JRWhHTXYybkhqNnlybWszYjNta0E4NDREUnlJNDFud2x1V2Q5R1ppUkVfOXFpWVAwUnlsX2tBdnZPNVhGMGZmYjR4RkJpSEdTYnVrdk9Za1A?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -120,6 +120,20 @@
     }
   ],
   "videos": [
+    {
+      "title": "かげろう巡査部長 がライブ配信中！【スプラトゥーン3生配信】昇格戦やってS+に到達させた後にバンカラ。",
+      "channel": "かげろう巡査部長",
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=PJ-iuiACqR8",
+      "thumbnail": "https://i.ytimg.com/vi/PJ-iuiACqR8/hqdefault.jpg"
+    },
+    {
+      "title": "【スプラトゥーン３】参加型！初見も常連もみんなで遊ぼうぜナワバリバトル！",
+      "channel": "宍舞ぼの ゲームCh.",
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=FkOnMl07zoI",
+      "thumbnail": "https://i.ytimg.com/vi/FkOnMl07zoI/hqdefault.jpg"
+    },
     {
       "title": "気持ちよくなりたいんです。#スプラトゥーン3 #splatoon3",
       "channel": "らけな",
@@ -142,25 +156,11 @@
       "thumbnail": "https://i.ytimg.com/vi/JIvNCb1oLqY/hqdefault.jpg"
     },
     {
-      "title": "【スプラトゥーン3】シューターはイカ移動を多用すべし #スプラトゥーン3 #スプラ #スプラ3 #splatoon3 #shorts",
-      "channel": "ましゅまろch",
+      "title": "ウルショ最強！ #012",
+      "channel": "ぜん",
       "published": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=RXgi3b__qbo",
-      "thumbnail": "https://i.ytimg.com/vi/RXgi3b__qbo/hqdefault.jpg"
-    },
-    {
-      "title": "スプラ3『毎日投稿×ショートキル集』Part.444#splatoon3 #スプラ3 #スプラトゥーン3 #ショート Posted almost every day x Kill Collection",
-      "channel": "すばる.689game Labo",
-      "published": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=SNx3sz3PG_M",
-      "thumbnail": "https://i.ytimg.com/vi/SNx3sz3PG_M/hqdefault.jpg"
-    },
-    {
-      "title": "スプラシューター ダブルキル！（ザトウマーケット） #1 #スプラトゥーン3 #Shorts",
-      "channel": "にゅにゅにゅ",
-      "published": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=f9kDFa_uBMo",
-      "thumbnail": "https://i.ytimg.com/vi/f9kDFa_uBMo/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=VVIlkBGXt1E",
+      "thumbnail": "https://i.ytimg.com/vi/VVIlkBGXt1E/hqdefault.jpg"
     }
   ]
 }
