@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 07:54 JST",
+  "updated_at": "2026-12-14 20:52 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,20 +63,6 @@
   ],
   "news": [
     {
-      "title": "正式リリースから約3年半，ファンの後押しを受けて日本語化。ラブデリック作品に着想を得たアドベンチャー「24 Killers」がアップデート",
-      "link": "https://www.4gamer.net/games/066/G106680/20261213003/",
-      "source": "4Gamer",
-      "published": "2026-12-13 13:04",
-      "summary": "HappyShabbyGamesは本日（2026年12月13日），PC用ソフト「24Killers」に日本語を追加するアップデートを配信した。ラブデリックの作品に着想を得た本作は，助けたモンスターに変身して無人島を探索す"
-    },
-    {
-      "title": "「チェンクロ」，“未来への導標「幻想と運命の賢者」フェス”を開催",
-      "link": "https://www.4gamer.net/games/223/G022384/20261211095/",
-      "source": "4Gamer",
-      "published": "2026-12-13 11:00",
-      "summary": ""
-    },
-    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -91,10 +77,17 @@
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
     },
     {
+      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-27 17:00",
+      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
+    },
+    {
       "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
+      "published": "2026-11-18 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     },
     {
@@ -117,50 +110,57 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-18 17:00",
       "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
+    },
+    {
+      "title": "『スプラトゥーン3』のXマッチにフレンドと2人1組で参加可能に。アップデートVer.12.0.0が11月18日配信 - 電ファミニコゲーマー",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JRWhHTXYybkhqNnlybWszYjNta0E4NDREUnlJNDFud2x1V2Q5R1ppUkVfOXFpWVAwUnlsX2tBdnZPNVhGMGZmYjR4RkJpSEdTYnVrdk9Za1A?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "『スプラトゥーン3』のXマッチにフレンドと2人1組で参加可能に。アップデートVer.12.0.0が11月18日配信 電ファミニコゲーマー"
     }
   ],
   "videos": [
     {
-      "title": "味方に利敵行為されてしまった者による闇落ちキャリー劇【Splatoon3】",
-      "channel": "SUTATA のゲーム実況",
-      "published": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=v9F1v_nt9mU",
-      "thumbnail": "https://i.ytimg.com/vi/v9F1v_nt9mU/hqdefault.jpg"
+      "title": "気持ちよくなりたいんです。#スプラトゥーン3 #splatoon3",
+      "channel": "らけな",
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=DsqCU-JQyIQ",
+      "thumbnail": "https://i.ytimg.com/vi/DsqCU-JQyIQ/hqdefault.jpg"
     },
     {
-      "title": "枠立て直し 朝かチュ、して？【XP2765】【スプラシューター】【スプラトゥーン３】",
-      "channel": "てち",
-      "published": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=zswQa6_uckU",
-      "thumbnail": "https://i.ytimg.com/vi/zswQa6_uckU/hqdefault.jpg"
+      "title": "向かうとこ敵なしって話 #スプラトゥーン3 #スプラ3 #スプラシューター #ウルトラショット #レベチかわいい！",
+      "channel": "わいちょ",
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=pQG9jLiIQXQ",
+      "thumbnail": "https://i.ytimg.com/vi/pQG9jLiIQXQ/hqdefault.jpg"
     },
     {
-      "title": "#スプラトゥーン3 #splatoon3 参加型！オープン募集、人くるまでXマッチ",
-      "channel": "あーる(すししょくにん)",
-      "published": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=jTe1QG_nCxE",
-      "thumbnail": "https://i.ytimg.com/vi/jTe1QG_nCxE/hqdefault.jpg"
+      "title": "金バッジ相手に24キルで破壊したXマッチ【スプラトゥーン3】",
+      "channel": "Luck/ラック",
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=JIvNCb1oLqY",
+      "thumbnail": "https://i.ytimg.com/vi/JIvNCb1oLqY/hqdefault.jpg"
     },
     {
-      "title": "朝かチュ、して？【XP2765】【スプラシューター】【スプラトゥーン３】",
-      "channel": "てち",
-      "published": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=QbWLDMof1m0",
-      "thumbnail": "https://i.ytimg.com/vi/QbWLDMof1m0/hqdefault.jpg"
+      "title": "【スプラトゥーン3】シューターはイカ移動を多用すべし #スプラトゥーン3 #スプラ #スプラ3 #splatoon3 #shorts",
+      "channel": "ましゅまろch",
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=RXgi3b__qbo",
+      "thumbnail": "https://i.ytimg.com/vi/RXgi3b__qbo/hqdefault.jpg"
     },
     {
-      "title": "◉スプラトゥーン3 2026 春【 Fresh Season 】シューターで頑張る 楽しんでエリア🫟 ② 2026年3月1日 #スプラトゥーン3 #splatoon3 #スプラ3",
-      "channel": "HAKILOLI.",
-      "published": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=yX82XDGDt3c",
-      "thumbnail": "https://i.ytimg.com/vi/yX82XDGDt3c/hqdefault.jpg"
+      "title": "スプラ3『毎日投稿×ショートキル集』Part.444#splatoon3 #スプラ3 #スプラトゥーン3 #ショート Posted almost every day x Kill Collection",
+      "channel": "すばる.689game Labo",
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=SNx3sz3PG_M",
+      "thumbnail": "https://i.ytimg.com/vi/SNx3sz3PG_M/hqdefault.jpg"
     },
     {
-      "title": "最初は危なかった...。#スプラトゥーン3 #スプラ3 #ウルトラショット #スプラシューター #ガチエリア",
-      "channel": "きそがわ_",
-      "published": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=osKO0LqoVBU",
-      "thumbnail": "https://i.ytimg.com/vi/osKO0LqoVBU/hqdefault.jpg"
+      "title": "スプラシューター ダブルキル！（ザトウマーケット） #1 #スプラトゥーン3 #Shorts",
+      "channel": "にゅにゅにゅ",
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=f9kDFa_uBMo",
+      "thumbnail": "https://i.ytimg.com/vi/f9kDFa_uBMo/hqdefault.jpg"
     }
   ]
 }
