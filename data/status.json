@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 20:35 JST",
+  "updated_at": "2026-12-16 08:00 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,6 +63,13 @@
   ],
   "news": [
     {
+      "title": "「Path of Exile 2」の同時接続プレイヤーが95万8000人に到達。正式リリースから数日で同接100万人に迫る勢いへ",
+      "link": "https://www.4gamer.net/games/486/G048642/20261215044/",
+      "source": "4Gamer",
+      "published": "2026-12-15 21:14",
+      "summary": "GrindingGearGamesは2026年12月14日，アクションRPG「PathofExile2」の同時接続プレイヤー数が95万8000人に達したと発表した。本作は，2013年にリリースされた「PathofExil"
+    },
+    {
       "title": "公式情報番組「日本一ソフトウェア UNTITLED//Lite」，12月17日20：00から配信。発表済み作品の続報や，アプデ＆DLC情報などが紹介される",
       "link": "https://www.4gamer.net/games/999/G999905/20261212010/",
       "source": "4Gamer",
@@ -84,20 +91,6 @@
       "summary": "ポケットペアは、モンスター育成オープンワールドサバイバルクラフトゲーム「Palworld / パルワールド」のv1.1アップデート「Side by Side」の配信を開始した。"
     },
     {
-      "title": "「スト6」、バトルバランス調整を予告。12月17日12時からメンテナンスへエドとリリーの水着コス「Outfit 4」発売日合わせ",
-      "link": "https://game.watch.impress.co.jp/docs/news/2164807.html",
-      "source": "GAME Watch",
-      "published": "2026-12-15 11:29",
-      "summary": "カプコンは、プレイステーション 5/プレイステーション 4/Xbox Series X|S/Nintendo Switch 2/PC用対戦格闘ゲーム「ストリートファイター6」において、バトルバランス調整のアップデートを1"
-    },
-    {
-      "title": "Apple、iPhoneのアップデート「iOS 27.3」配信開始。「Safari」に新機能を搭載iPhone Duoでは顔認識によるロック解除も",
-      "link": "https://game.watch.impress.co.jp/docs/news/2164782.html",
-      "source": "GAME Watch",
-      "published": "2026-12-15 10:43",
-      "summary": "Appleは12月15日、iPhone向けのOSアップデート「iOS 27.3」の配信を開始した。"
-    },
-    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -117,9 +110,30 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
+    },
+    {
+      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-27 17:00",
+      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
     }
   ],
   "videos": [
+    {
+      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
+      "channel": "ぷーの実況がむしゃらスプラトゥーン",
+      "published": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=9Rku-sZ-ud4",
+      "thumbnail": "https://i.ytimg.com/vi/9Rku-sZ-ud4/hqdefault.jpg"
+    },
+    {
+      "title": "しいへい杯練習配信 ごめんな友よ【Splatoon3】",
+      "channel": "がうがうちゃんねる(がうる)",
+      "published": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=BsMIHWiCRdg",
+      "thumbnail": "https://i.ytimg.com/vi/BsMIHWiCRdg/hqdefault.jpg"
+    },
     {
       "title": "ヤグラのボディーガード #スプラトゥーン3 #スプラ3 #スプラシューター #ウルトラショット #トンツカタンタン",
       "channel": "わいちょ",
@@ -147,20 +161,6 @@
       "published": "2026-12-15",
       "url": "https://www.youtube.com/watch?v=IRlKEOc_AcQ",
       "thumbnail": "https://i.ytimg.com/vi/IRlKEOc_AcQ/hqdefault.jpg"
-    },
-    {
-      "title": "延長戦、守り切れるか!?ラストはまさかのジャンプ狩り #スプラトゥーン3 #shorts",
-      "channel": "40代スプラ部",
-      "published": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=58v5ot5iyio",
-      "thumbnail": "https://i.ytimg.com/vi/58v5ot5iyio/hqdefault.jpg"
-    },
-    {
-      "title": "じっくり / ラクト苦行380回 スプラ3 LACT-450MILK タカアシ経済特区 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
-      "channel": "むふれ チャージャー克服ちゃんねる",
-      "published": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=hBWK2OuWpd8",
-      "thumbnail": "https://i.ytimg.com/vi/hBWK2OuWpd8/hqdefault.jpg"
     }
   ]
 }
