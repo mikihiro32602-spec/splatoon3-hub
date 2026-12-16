@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 08:00 JST",
+  "updated_at": "2026-12-16 19:45 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,32 +63,25 @@
   ],
   "news": [
     {
-      "title": "「Path of Exile 2」の同時接続プレイヤーが95万8000人に到達。正式リリースから数日で同接100万人に迫る勢いへ",
-      "link": "https://www.4gamer.net/games/486/G048642/20261215044/",
+      "title": "「NGS ver.2」，緊急クエスト「深遠に甦りし巨なる躯」を追加",
+      "link": "https://www.4gamer.net/games/521/G052100/20261216045/",
       "source": "4Gamer",
-      "published": "2026-12-15 21:14",
-      "summary": "GrindingGearGamesは2026年12月14日，アクションRPG「PathofExile2」の同時接続プレイヤー数が95万8000人に達したと発表した。本作は，2013年にリリースされた「PathofExil"
+      "published": "2026-12-16 19:43",
+      "summary": ""
     },
     {
-      "title": "公式情報番組「日本一ソフトウェア UNTITLED//Lite」，12月17日20：00から配信。発表済み作品の続報や，アプデ＆DLC情報などが紹介される",
-      "link": "https://www.4gamer.net/games/999/G999905/20261212010/",
+      "title": "「プロセカ」，「キュートなカノジョ」セカイver.のフルサイズ2DMVを公開",
+      "link": "https://www.4gamer.net/games/476/G047609/20261216044/",
       "source": "4Gamer",
-      "published": "2026-12-15 20:00",
-      "summary": "日本一ソフトウェアは本日（2026年12月15日），情報番組「日本一ソフトウェアUNTITLED//Lite」を，公式YouTubeチャンネル「日本一チャンネル」で12月17日20：00から配信すると発表した。発表済みタ"
+      "published": "2026-12-16 19:37",
+      "summary": ""
     },
     {
-      "title": "PS5本体アプデ「バージョン：26.08-14.42.00」が配信開始システムソフトウェアのセキュリティー修正",
-      "link": "https://game.watch.impress.co.jp/docs/news/2164996.html",
-      "source": "GAME Watch",
-      "published": "2026-12-15 16:44",
-      "summary": "ソニー・インタラクティブエンタテインメントは12月15日、プレイステーション 5（PS5）のシステムソフトウェアアップデート「バージョン：26.08-14.42.00」の配信を開始した。"
-    },
-    {
-      "title": "「パルワールド」v1.1アップデート「Side by Side」本日配信開始！ すべての塔ボスが冒険の仲間に",
-      "link": "https://game.watch.impress.co.jp/docs/news/2164900.html",
-      "source": "GAME Watch",
-      "published": "2026-12-15 14:25",
-      "summary": "ポケットペアは、モンスター育成オープンワールドサバイバルクラフトゲーム「Palworld / パルワールド」のv1.1アップデート「Side by Side」の配信を開始した。"
+      "title": "「英傑大戦 古幻相剋の八象」，新バージョンVer.3.6.0の稼働を開始",
+      "link": "https://www.4gamer.net/games/574/G057428/20261216042/",
+      "source": "4Gamer",
+      "published": "2026-12-16 19:21",
+      "summary": ""
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -108,7 +101,7 @@
       "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
+      "published": "2026-11-18 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     },
     {
@@ -117,50 +110,57 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-27 17:00",
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
+    },
+    {
+      "title": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ - AUTOMATON",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWk42X3pvcVlueHA4S0xEUDNmd3pZTzVnSjlhdnFIdnREbVFYYU9TNnNXamhEQ3Z5UXFRYkZFc0gyQ3VHeld1WXdlY3BlU0JGb1hJSmhhT1ZvOFZjOFFGM1FSOFVXM1htTGM0Yw?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
     }
   ],
   "videos": [
     {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=9Rku-sZ-ud4",
-      "thumbnail": "https://i.ytimg.com/vi/9Rku-sZ-ud4/hqdefault.jpg"
-    },
-    {
-      "title": "しいへい杯練習配信 ごめんな友よ【Splatoon3】",
-      "channel": "がうがうちゃんねる(がうる)",
-      "published": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=BsMIHWiCRdg",
-      "thumbnail": "https://i.ytimg.com/vi/BsMIHWiCRdg/hqdefault.jpg"
-    },
-    {
-      "title": "ヤグラのボディーガード #スプラトゥーン3 #スプラ3 #スプラシューター #ウルトラショット #トンツカタンタン",
+      "title": "野良でナイス飛び交うと気持ちいい！ #スプラトゥーン3 #スプラ3 #スプラシューター #ウルトラショット",
       "channel": "わいちょ",
-      "published": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=7HVeboGkijM",
-      "thumbnail": "https://i.ytimg.com/vi/7HVeboGkijM/hqdefault.jpg"
+      "published": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=8d2oZmZFgeM",
+      "thumbnail": "https://i.ytimg.com/vi/8d2oZmZFgeM/hqdefault.jpg"
     },
     {
-      "title": "スプラシューター ダブルキル！（ナンプラー遺跡） #1 #スプラトゥーン3 #Shorts",
+      "title": "スプラシューター ダブルキル！（ナンプラー遺跡） #2 #スプラトゥーン3 #Shorts",
       "channel": "にゅにゅにゅ",
-      "published": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=-0R9fbLRyrM",
-      "thumbnail": "https://i.ytimg.com/vi/-0R9fbLRyrM/hqdefault.jpg"
+      "published": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=DRIcdL6k4sk",
+      "thumbnail": "https://i.ytimg.com/vi/DRIcdL6k4sk/hqdefault.jpg"
     },
     {
-      "title": "ウルショで連キル！(187) #スプラトゥーン3 #splatoon3 #スプラ3 #スプラシューター #ウルトラショット",
-      "channel": "りくねこぉ",
-      "published": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=ygyBQ7yfHc4",
-      "thumbnail": "https://i.ytimg.com/vi/ygyBQ7yfHc4/hqdefault.jpg"
+      "title": "バリア割って、テイオウで2人壊した【スプラシューター煌・ガチアサリ】#スプラ3",
+      "channel": "うみぃー",
+      "published": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=VhKGsnR5W4c",
+      "thumbnail": "https://i.ytimg.com/vi/VhKGsnR5W4c/hqdefault.jpg"
     },
     {
-      "title": "【スプラ3】元環境破壊ブキ1選【ラクト450】【スプラトゥーン3】#shorts",
-      "channel": "うりch-私立イノシシ大学-",
-      "published": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=IRlKEOc_AcQ",
-      "thumbnail": "https://i.ytimg.com/vi/IRlKEOc_AcQ/hqdefault.jpg"
+      "title": "セルフナイス #014",
+      "channel": "ぜん",
+      "published": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=B08LWgxrFRM",
+      "thumbnail": "https://i.ytimg.com/vi/B08LWgxrFRM/hqdefault.jpg"
+    },
+    {
+      "title": "【スプラ3】最新アプデ後も隠れた強みがある神武器！”スシコラ”解説！機動力×安定感！【スプラシューターコラボ】【スプラトゥーン3】【スプラ3】【おすすめギア解説】",
+      "channel": "おさこう【解説実況】",
+      "published": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=rzrMzaBSCck",
+      "thumbnail": "https://i.ytimg.com/vi/rzrMzaBSCck/hqdefault.jpg"
+    },
+    {
+      "title": "忖度4連 / 深く考えない スプラ3 ノヴァブラスターネオ オヒョウ海運 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=vIajg8I_Aag",
+      "thumbnail": "https://i.ytimg.com/vi/vIajg8I_Aag/hqdefault.jpg"
     }
   ]
 }
