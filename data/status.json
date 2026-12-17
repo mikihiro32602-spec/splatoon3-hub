@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 07:24 JST",
+  "updated_at": "2026-12-17 19:39 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,25 +63,46 @@
   ],
   "news": [
     {
-      "title": "「NGS ver.2」，緊急クエスト「深遠に甦りし巨なる躯」を追加",
-      "link": "https://www.4gamer.net/games/521/G052100/20261216045/",
+      "title": "「サカつく2027」，Ver.3.0アップデートでFCバルセロナを実装",
+      "link": "https://www.4gamer.net/games/915/G091522/20261217043/",
       "source": "4Gamer",
-      "published": "2026-12-16 19:43",
+      "published": "2026-12-17 18:56",
       "summary": ""
     },
     {
-      "title": "「プロセカ」，「キュートなカノジョ」セカイver.のフルサイズ2DMVを公開",
-      "link": "https://www.4gamer.net/games/476/G047609/20261216044/",
+      "title": "「Marathon」，無料で遊べる“スターターエディション”のリリースが決定。2027年3月の大型アップデートとともに登場予定",
+      "link": "https://www.4gamer.net/games/709/G070952/20261217028/",
       "source": "4Gamer",
-      "published": "2026-12-16 19:37",
-      "summary": ""
+      "published": "2026-12-17 15:35",
+      "summary": "Bungieは本日（2026年12月17日），サービス中のPvPvE脱出シューター「Marathon」の無料スターターエディションを2027年3月にリリースすると発表した。無料版の仕様についてはまだ明かされていないが，今"
     },
     {
-      "title": "「英傑大戦 古幻相剋の八象」，新バージョンVer.3.6.0の稼働を開始",
-      "link": "https://www.4gamer.net/games/574/G057428/20261216042/",
-      "source": "4Gamer",
-      "published": "2026-12-16 19:21",
-      "summary": ""
+      "title": "「原神」の世界が冬の横浜に！「雪国からのファンタジア」フォトレポート。POP UP STOREやスタンプラリーが出現新バージョンのリリースを記念したイベントを撮り下ろしで紹介",
+      "link": "https://game.watch.impress.co.jp/docs/kikaku/2165670.html",
+      "source": "GAME Watch",
+      "published": "2026-12-17 15:55",
+      "summary": "HoYoverseは、プレイステーション 5/Xbox Series X|S/Android/iOS/PC用のオープンワールドRPG「原神」において、最新アップデートとなるVer.7.3「彼女が愛する世界」のリリースを記"
+    },
+    {
+      "title": "2002年から続くMMORPG「リネージュ リマスター」は「クラシック」と異なる発展を目指す2027年3月ごろ実装の新クラス「Moonshadow」や日本向けの調整方針などをインタビュー",
+      "link": "https://game.watch.impress.co.jp/docs/interview/2164890.html",
+      "source": "GAME Watch",
+      "published": "2026-12-17 15:26",
+      "summary": "日本では2002年から運営されているPC向けMMORPG「リネージュ」（現在のサービス名は「リネージュ リマスター」）。11月に開催された韓国でのユーザーイベント「リネージュ フェスティバル」に合わせて、リネージュ Ca"
+    },
+    {
+      "title": "「スト6」ドライブインパクトがジャスパ反撃なしに！ アルジュンの白ダメ下方修正などバトル調整リスト公開",
+      "link": "https://game.watch.impress.co.jp/docs/news/2165564.html",
+      "source": "GAME Watch",
+      "published": "2026-12-17 11:41",
+      "summary": "カプコンは12月17日、プレイステーション 5/プレイステーション 4/Xbox Series X|S/Nintendo Switch 2/PC用対戦格闘ゲーム「ストリートファイター6」における、バトルバランス調整のアッ"
+    },
+    {
+      "title": "Switch2/Switch「ピクミン4」更新データVer.2.0.1配信開始。ジャイロ操作の不具合などを修正",
+      "link": "https://game.watch.impress.co.jp/docs/news/2165555.html",
+      "source": "GAME Watch",
+      "published": "2026-12-17 11:30",
+      "summary": "任天堂は12月17日、Nintendo Switch 2 /Nintendo Switch用リアルタイムストラテジー・アクション「ピクミン4」の更新データVer.2.0.1を配信開始した。"
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -96,71 +117,50 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-27 17:00",
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
-    },
-    {
-      "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
-      "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
-    },
-    {
-      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-27 17:00",
-      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
-    },
-    {
-      "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
-      "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     }
   ],
   "videos": [
     {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=F1clHLYSKrs",
-      "thumbnail": "https://i.ytimg.com/vi/F1clHLYSKrs/hqdefault.jpg"
+      "title": "ガバガバエイムのワイプアウト #015",
+      "channel": "ぜん",
+      "published": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=jlrm0q4GMKw",
+      "thumbnail": "https://i.ytimg.com/vi/jlrm0q4GMKw/hqdefault.jpg"
     },
     {
-      "title": "#スプラトゥーン3 #かっこいいキル集 #iris out #スプラシューター",
-      "channel": "あき",
-      "published": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=HN7EpSHY1Ys",
-      "thumbnail": "https://i.ytimg.com/vi/HN7EpSHY1Ys/hqdefault.jpg"
+      "title": "スプラシューター ダブルキル！（ナンプラー遺跡） #3 #スプラトゥーン3 #Shorts",
+      "channel": "にゅにゅにゅ",
+      "published": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=P38953wUV9o",
+      "thumbnail": "https://i.ytimg.com/vi/P38953wUV9o/hqdefault.jpg"
     },
     {
-      "title": "◉スプラトゥーン3 2026 春【 Fresh Season 】シューターで頑張る🫟 ④ [ 作業用 ] 2026年3月1日〜5月31日 #スプラトゥーン3 #splatoon3 #スプラ3",
-      "channel": "HAKILOLI. [ Lizel. ]",
-      "published": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=VJc9tBo_6rY",
-      "thumbnail": "https://i.ytimg.com/vi/VJc9tBo_6rY/hqdefault.jpg"
+      "title": "No,3 #スプラトゥーン3 #スプラ #編集 #trustme # #game #スプラシューターコラボ #スシコラ #スクイックリン",
+      "channel": "12時間睡眠",
+      "published": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=Vr1oAh57FEg",
+      "thumbnail": "https://i.ytimg.com/vi/Vr1oAh57FEg/hqdefault.jpg"
     },
     {
-      "title": "エリアはこうやって立ち回るのか...。 #スプラトゥーン3 #スプラ3 #ウルトラショット #スプラシューター #ガチエリア",
-      "channel": "きそがわ_",
-      "published": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=wGake7Qz_cE",
-      "thumbnail": "https://i.ytimg.com/vi/wGake7Qz_cE/hqdefault.jpg"
+      "title": "サメチャクチ / 派手なだけ スプラ3 ノーチラス79 カジキ空港 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=vR9Sx5RWbJ8",
+      "thumbnail": "https://i.ytimg.com/vi/vR9Sx5RWbJ8/hqdefault.jpg"
     },
     {
-      "title": "毎日投稿55日目 #スプラトゥーン3 #スプラ3 #splatoon3 #プライムシューター #ガチアサリ",
-      "channel": "マルマインたなか",
-      "published": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=XwcCCFAVt_c",
-      "thumbnail": "https://i.ytimg.com/vi/XwcCCFAVt_c/hqdefault.jpg"
+      "title": "裏どり3連キル #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
+      "channel": "ちゃばたけちゃんねる",
+      "published": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=Hc_JPC-hQB4",
+      "thumbnail": "https://i.ytimg.com/vi/Hc_JPC-hQB4/hqdefault.jpg"
     },
     {
-      "title": "raizin編成紹介",
-      "channel": "あいびさー RAIZINサブリーダー 2000祝",
-      "published": "2026-12-16",
-      "url": "https://www.youtube.com/watch?v=Ry3LjJaT2l0",
-      "thumbnail": "https://i.ytimg.com/vi/Ry3LjJaT2l0/hqdefault.jpg"
+      "title": "逆転の可能性を潰すウルトラショット！ #スプラトゥーン3 #スプラ3 #スプラシューター #ウルトラショット #ラズライト",
+      "channel": "わいちょ",
+      "published": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=HHjUAcXt8Cg",
+      "thumbnail": "https://i.ytimg.com/vi/HHjUAcXt8Cg/hqdefault.jpg"
     }
   ]
 }
