@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 07:32 JST",
+  "updated_at": "2026-12-21 19:48 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,18 +63,11 @@
   ],
   "news": [
     {
-      "title": "「Heroes of Might and Magic: Olden Era」，今年最後の大規模アップデートを実施。新マップや新ドラゴン，多数のアーティファクトなどが登場",
-      "link": "https://www.4gamer.net/games/833/G083384/20261219008/",
+      "title": "PC版「gogh: Focus with Your Avatar」，大型無料アップデートを実施。お気に入りのアバターをデスクトップに表示できるモードが追加",
+      "link": "https://www.4gamer.net/games/855/G085573/20261221015/",
       "source": "4Gamer",
-      "published": "2026-12-19 12:32",
-      "summary": "HoodedHorseは，アーリーアクセス版を配信中のターン制ストラテジー「HeroesofMightandMagic:OldenEra」の新たなアップデートを配信したと発表し，トレイラーを公開した。アップデートでは，シ"
-    },
-    {
-      "title": "カプセルトイ「アンダーテイル つまんでつなげてマスコット2」が12月第3週に発売ボールチェーンver.とカニカンver.の全10種がラインナップ",
-      "link": "https://game.watch.impress.co.jp/docs/news/2165108.html",
-      "source": "GAME Watch",
-      "published": "2026-12-20 00:00",
-      "summary": "バンダイは、ガシャポン「UNDERTALE つまんでつなげてマスコット2」を12月第3週に発売する。価格は1回300円。"
+      "published": "2026-12-21 15:08",
+      "summary": "ambrは本日，PC版「gogh:FocuswithYourAvatar」の大型無料アップデートを実施した。今回のアップデートでは，新たに「デスクトップコンパニオンモード」と「GuestPass（無料版）」が登場した。"
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -117,50 +110,57 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-27 17:00",
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
+    },
+    {
+      "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     }
   ],
   "videos": [
     {
-      "title": "初効果音をつけて投稿！ #スプラ3 #スプラトゥーン3 #ウルトラショット #スプラシューター #ガチエリア",
-      "channel": "きそがわ_",
-      "published": "2026-12-20",
-      "url": "https://www.youtube.com/watch?v=IUmUchISo1A",
-      "thumbnail": "https://i.ytimg.com/vi/IUmUchISo1A/hqdefault.jpg"
+      "title": "【Xマッチ】月曜日がきた！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
+      "channel": "しゃむねっこch",
+      "published": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=8pjiCqVMQaI",
+      "thumbnail": "https://i.ytimg.com/vi/8pjiCqVMQaI/hqdefault.jpg"
     },
     {
-      "title": "スプラシューター★5バッジへの道 Road to the 5-Star Splattershot Badge #58 #splatoon3",
+      "title": "スシとヒロシ論争終わらせてみた #エクスプロッシャー #スプラトゥーン3 #スプラ3 #スプラシューター#shorts",
+      "channel": "うどん",
+      "published": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=esw5f8pDitw",
+      "thumbnail": "https://i.ytimg.com/vi/esw5f8pDitw/hqdefault.jpg"
+    },
+    {
+      "title": "4人相手に勝ってしまうスプラシューター【スプラトゥーン3】 #splatoon3 #スプラ3 #スプラトゥーン3 #shorts",
+      "channel": "Luck/ラック",
+      "published": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=hBDZ0u7GeAo",
+      "thumbnail": "https://i.ytimg.com/vi/hBDZ0u7GeAo/hqdefault.jpg"
+    },
+    {
+      "title": "当たり～ / うれしー スプラ3 スプラシューター ヒラメが丘団地 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=qKl1GqIyXuE",
+      "thumbnail": "https://i.ytimg.com/vi/qKl1GqIyXuE/hqdefault.jpg"
+    },
+    {
+      "title": "ガチアサリ最高の瞬間 #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
+      "channel": "ちゃばたけちゃんねる",
+      "published": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=25uh1AQ8Ot4",
+      "thumbnail": "https://i.ytimg.com/vi/25uh1AQ8Ot4/hqdefault.jpg"
+    },
+    {
+      "title": "スプラシューター★5バッジへの道 Road to the 5-Star Splattershot Badge #60 #splatoon3",
       "channel": "SplatWorld",
-      "published": "2026-12-20",
-      "url": "https://www.youtube.com/watch?v=8uUIrXxZFq0",
-      "thumbnail": "https://i.ytimg.com/vi/8uUIrXxZFq0/hqdefault.jpg"
-    },
-    {
-      "title": "壁のナイスダマは刺さる #スプラトゥーン3 #splatoon3",
-      "channel": "らけな",
-      "published": "2026-12-20",
-      "url": "https://www.youtube.com/watch?v=uyEyPhzOwE4",
-      "thumbnail": "https://i.ytimg.com/vi/uyEyPhzOwE4/hqdefault.jpg"
-    },
-    {
-      "title": "【強いし楽しすぎるw】 #スプラトゥーン3 #キルショット #スプラシューター",
-      "channel": "ちいどら",
-      "published": "2026-12-20",
-      "url": "https://www.youtube.com/watch?v=ecLXJi1HOWU",
-      "thumbnail": "https://i.ytimg.com/vi/ecLXJi1HOWU/hqdefault.jpg"
-    },
-    {
-      "title": "味方ほんまにありがとう #018",
-      "channel": "ぜん",
-      "published": "2026-12-20",
-      "url": "https://www.youtube.com/watch?v=WkT6uUhhPUo",
-      "thumbnail": "https://i.ytimg.com/vi/WkT6uUhhPUo/hqdefault.jpg"
-    },
-    {
-      "title": "最近ウルショが当たりまくる🎯 #スプラトゥーン3 #スプラ #スプラ3 #splatoon3 #スプラシューター #スシ",
-      "channel": "まれちゃんねる",
-      "published": "2026-12-20",
-      "url": "https://www.youtube.com/watch?v=TahwEO_uwFI",
-      "thumbnail": "https://i.ytimg.com/vi/TahwEO_uwFI/hqdefault.jpg"
+      "published": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=-M83Vgr7PIc",
+      "thumbnail": "https://i.ytimg.com/vi/-M83Vgr7PIc/hqdefault.jpg"
     }
   ]
 }
