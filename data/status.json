@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 19:43 JST",
+  "updated_at": "2026-12-23 07:28 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,6 +63,13 @@
   ],
   "news": [
     {
+      "title": "巨大艦「ロドス」の登場で物語が加速する。「アークナイツ：エンドフィールド」Ver.2.0先行プレイ――新機能で途中からの復帰も快適に",
+      "link": "https://www.4gamer.net/games/622/G062211/20261221001/",
+      "source": "4Gamer",
+      "published": "2026-12-22 21:55",
+      "summary": "「アークナイツ：エンドフィールド」のVer.2.0では，製薬会社「ロドス・アイランド」の拠点がある新天地「白亜原」が登場する。先行プレイで分かった，新オペレーター「ワルファリン」「ナンチー」の魅力や，新モード「破砕協約」"
+    },
+    {
       "title": "Apple、iPhoneの本体アプデ「iOS 27.3.1」配信開始。セキュリティ修正を実施",
       "link": "https://game.watch.impress.co.jp/docs/news/2166776.html",
       "source": "GAME Watch",
@@ -84,18 +91,18 @@
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
     },
     {
-      "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16OGZVTWZTWXU1d08zTmdBdmpCQS14VmdzTEllNVV3cUpMS2xGcXVCbHJ0VGFUNjYyQWZRZDdlTG9GQmJJR2QtUnYxNlUzZTBnOXc?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
-      "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
-    },
-    {
       "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-18 17:00",
       "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
+    },
+    {
+      "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16OGZVTWZTWXU1d08zTmdBdmpCQS14VmdzTEllNVV3cUpMS2xGcXVCbHJ0VGFUNjYyQWZRZDdlTG9GQmJJR2QtUnYxNlUzZTBnOXc?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-18 17:00",
+      "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
     },
     {
       "title": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ - AUTOMATON",
@@ -110,57 +117,50 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
-    },
-    {
-      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-27 17:00",
-      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
     }
   ],
   "videos": [
+    {
+      "title": "【ソロで27目指すXマッチ】スシ無印 de ガチヤグラ @ナメロウ、アマビ【スプラトゥーン３】",
+      "channel": "なーすけ",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=c9s_FEMsQ7w",
+      "thumbnail": "https://i.ytimg.com/vi/c9s_FEMsQ7w/hqdefault.jpg"
+    },
+    {
+      "title": "【スプラトゥーン3】久しぶりXマッチ、スプラシューターでXP盛るぞ【splatoon 3】",
+      "channel": "Leia",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=TUjhtj0fN_I",
+      "thumbnail": "https://i.ytimg.com/vi/TUjhtj0fN_I/hqdefault.jpg"
+    },
+    {
+      "title": "【スプラ3】ガチホコ昇天しかける瞬間 #スプラ3 #スプラトゥーン3 #スシ #スプラシューター",
+      "channel": "しらたまも",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=QpP85ayK6fU",
+      "thumbnail": "https://i.ytimg.com/vi/QpP85ayK6fU/hqdefault.jpg"
+    },
+    {
+      "title": "スプラシューター★5バッジへの道 Road to the 5-Star Splattershot Badge #64 #splatoon3",
+      "channel": "SplatWorld",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=iFDWNrjyvuE",
+      "thumbnail": "https://i.ytimg.com/vi/iFDWNrjyvuE/hqdefault.jpg"
+    },
+    {
+      "title": "なんで消えたんだろうか… #スプラトゥーン3 #splatoon3",
+      "channel": "らけな",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=RrZGj8T31DQ",
+      "thumbnail": "https://i.ytimg.com/vi/RrZGj8T31DQ/hqdefault.jpg"
+    },
     {
       "title": "苦手な武器で.ᐟ‪.ᐟ‪",
       "channel": "かなた",
       "published": "2026-12-22",
       "url": "https://www.youtube.com/watch?v=Qa66rXkwH90",
       "thumbnail": "https://i.ytimg.com/vi/Qa66rXkwH90/hqdefault.jpg"
-    },
-    {
-      "title": "味方ガチナイススギ #020",
-      "channel": "ぜん",
-      "published": "2026-12-22",
-      "url": "https://www.youtube.com/watch?v=-B709JfcP84",
-      "thumbnail": "https://i.ytimg.com/vi/-B709JfcP84/hqdefault.jpg"
-    },
-    {
-      "title": "オバフロが面白い！ #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
-      "channel": "ちゃばたけちゃんねる",
-      "published": "2026-12-22",
-      "url": "https://www.youtube.com/watch?v=VGH6oWCT_2M",
-      "thumbnail": "https://i.ytimg.com/vi/VGH6oWCT_2M/hqdefault.jpg"
-    },
-    {
-      "title": "スプラシューター★5バッジへの道 Road to the 5-Star Splattershot Badge #63 #splatoon3",
-      "channel": "SplatWorld",
-      "published": "2026-12-22",
-      "url": "https://www.youtube.com/watch?v=gbWZXMCEngU",
-      "thumbnail": "https://i.ytimg.com/vi/gbWZXMCEngU/hqdefault.jpg"
-    },
-    {
-      "title": "寒すぎ【XP2765】【スプラシューター】【スプラトゥーン３】",
-      "channel": "てち",
-      "published": "2026-12-22",
-      "url": "https://www.youtube.com/watch?v=W5vr0t3kkiI",
-      "thumbnail": "https://i.ytimg.com/vi/W5vr0t3kkiI/hqdefault.jpg"
-    },
-    {
-      "title": "スプラシューター気持ち良すぎる瞬間2選！ #スプラトゥーン3 #スプラ #shorts",
-      "channel": "ゆと",
-      "published": "2026-12-22",
-      "url": "https://www.youtube.com/watch?v=8tHoII2opfg",
-      "thumbnail": "https://i.ytimg.com/vi/8tHoII2opfg/hqdefault.jpg"
     }
   ]
 }
