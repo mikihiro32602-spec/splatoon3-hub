@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 07:28 JST",
+  "updated_at": "2026-12-22 19:43 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,11 +63,11 @@
   ],
   "news": [
     {
-      "title": "NPC擬態かくれんぼゲーム「OUTLIER」，新モード“だるまさんがころんだ”を実装。累計販売本数は10万本を突破",
-      "link": "https://www.4gamer.net/games/052/G105282/20261221049/",
-      "source": "4Gamer",
-      "published": "2026-12-21 20:34",
-      "summary": "PEPPERTUNAは2026年12月20日，Steamで配信中の「OUTLIER」の累計販売本数が10万本を超えたことを明かした。また同時に，新モード「だるまさんがころんだ」を追加するアップデートも配信している。"
+      "title": "Apple、iPhoneの本体アプデ「iOS 27.3.1」配信開始。セキュリティ修正を実施",
+      "link": "https://game.watch.impress.co.jp/docs/news/2166776.html",
+      "source": "GAME Watch",
+      "published": "2026-12-22 11:16",
+      "summary": "Appleは12月22日、iPhone向けのOSアップデート「iOS 27.3.1」の配信を開始した。"
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -84,18 +84,18 @@
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
     },
     {
-      "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
-      "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
-    },
-    {
       "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16OGZVTWZTWXU1d08zTmdBdmpCQS14VmdzTEllNVV3cUpMS2xGcXVCbHJ0VGFUNjYyQWZRZDdlTG9GQmJJR2QtUnYxNlUzZTBnOXc?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-18 17:00",
       "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
+    },
+    {
+      "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-18 17:00",
+      "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
     },
     {
       "title": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ - AUTOMATON",
@@ -105,62 +105,62 @@
       "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
     },
     {
-      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-27 17:00",
-      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
-    },
-    {
       "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
+    },
+    {
+      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-27 17:00",
+      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
     }
   ],
   "videos": [
     {
-      "title": "【スプラトゥーン3 参加型】初見さん大歓迎！みんなでエリアオープンやろうぜ！【1戦交代】",
-      "channel": "宍舞ぼの スプラトゥーンCh.",
-      "published": "2026-12-21",
-      "url": "https://www.youtube.com/watch?v=FIxbB83B5lQ",
-      "thumbnail": "https://i.ytimg.com/vi/FIxbB83B5lQ/hqdefault.jpg"
+      "title": "苦手な武器で.ᐟ‪.ᐟ‪",
+      "channel": "かなた",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=Qa66rXkwH90",
+      "thumbnail": "https://i.ytimg.com/vi/Qa66rXkwH90/hqdefault.jpg"
     },
     {
-      "title": "【スプラ3】参加型！ウデマエ不問！みんなで遊ぼう！まったりオープン！雑談歓迎！わかばシューター🔰ZAP練習中！！同時配信【#スプラトゥーン3 #Vtuber】",
-      "channel": "ほやちゃん!!",
-      "published": "2026-12-21",
-      "url": "https://www.youtube.com/watch?v=mcmKWkAodCY",
-      "thumbnail": "https://i.ytimg.com/vi/mcmKWkAodCY/hqdefault.jpg"
+      "title": "味方ガチナイススギ #020",
+      "channel": "ぜん",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=-B709JfcP84",
+      "thumbnail": "https://i.ytimg.com/vi/-B709JfcP84/hqdefault.jpg"
     },
     {
-      "title": "スプラシューターエリアチャレンジ！【Splatoon3】",
-      "channel": "これからはサトゥーがてきとうにゲームするってよch",
-      "published": "2026-12-21",
-      "url": "https://www.youtube.com/watch?v=WZ3yyJVRIGk",
-      "thumbnail": "https://i.ytimg.com/vi/WZ3yyJVRIGk/hqdefault.jpg"
+      "title": "オバフロが面白い！ #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
+      "channel": "ちゃばたけちゃんねる",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=VGH6oWCT_2M",
+      "thumbnail": "https://i.ytimg.com/vi/VGH6oWCT_2M/hqdefault.jpg"
     },
     {
-      "title": "スシいいねーー！ #スプラトゥーン3 #スプラ3 #スプラシューター",
-      "channel": "しゅーまる",
-      "published": "2026-12-21",
-      "url": "https://www.youtube.com/watch?v=LhunOwEy8Ao",
-      "thumbnail": "https://i.ytimg.com/vi/LhunOwEy8Ao/hqdefault.jpg"
-    },
-    {
-      "title": "スプラシューター★5バッジへの道 Road to the 5-Star Splattershot Badge #61 #splatoon3",
+      "title": "スプラシューター★5バッジへの道 Road to the 5-Star Splattershot Badge #63 #splatoon3",
       "channel": "SplatWorld",
-      "published": "2026-12-21",
-      "url": "https://www.youtube.com/watch?v=6UZS4ih_aCU",
-      "thumbnail": "https://i.ytimg.com/vi/6UZS4ih_aCU/hqdefault.jpg"
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=gbWZXMCEngU",
+      "thumbnail": "https://i.ytimg.com/vi/gbWZXMCEngU/hqdefault.jpg"
     },
     {
-      "title": "ブラスターも守るとは…やるね #スプラトゥーン3 #splatoon3",
-      "channel": "らけな",
-      "published": "2026-12-21",
-      "url": "https://www.youtube.com/watch?v=6V3BwHtqc9Q",
-      "thumbnail": "https://i.ytimg.com/vi/6V3BwHtqc9Q/hqdefault.jpg"
+      "title": "寒すぎ【XP2765】【スプラシューター】【スプラトゥーン３】",
+      "channel": "てち",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=W5vr0t3kkiI",
+      "thumbnail": "https://i.ytimg.com/vi/W5vr0t3kkiI/hqdefault.jpg"
+    },
+    {
+      "title": "スプラシューター気持ち良すぎる瞬間2選！ #スプラトゥーン3 #スプラ #shorts",
+      "channel": "ゆと",
+      "published": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=8tHoII2opfg",
+      "thumbnail": "https://i.ytimg.com/vi/8tHoII2opfg/hqdefault.jpg"
     }
   ]
 }
