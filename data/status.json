@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 19:44 JST",
+  "updated_at": "2026-12-24 07:29 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,18 +63,18 @@
   ],
   "news": [
     {
-      "title": "「みんなで空気読み。ワールド 韓国Ver.」，発売日が2027年1月28日に決定。韓国の日常を題材にした問題で「空気読めてる度」を診断",
-      "link": "https://www.4gamer.net/games/031/G103121/20261223028/",
+      "title": "「鳴潮」Ver.4.0試遊会のお祭り騒ぎをフォトレポート。無法者に，美男美女に，本社見学にと写真大量",
+      "link": "https://www.4gamer.net/games/634/G063420/20261211080/",
       "source": "4Gamer",
-      "published": "2026-12-23 18:20",
-      "summary": "グラビティゲームアライズは本日，PC/Switch2/Switch/iOS/Android向けの「みんなで空気読み。ワールド韓国Ver.」の発売日が2027年1月28日に決定したと発表した。本作は，日常の場面を描いた問題"
+      "published": "2026-12-24 07:00",
+      "summary": "「鳴潮」Ver.4.0実装に先駆けて行われた，中国メディア試遊会。その“お祭り騒ぎな一部始終”をフォトレポートでお届けする。会場の無法者に，美男美女に，本社見学に，生のモーションキャプチャにと大量の写真でご紹介。"
     },
     {
-      "title": "「崩壊：スターレイル」，Ver.4.8「フィルムから来た旅人」へアップデート。「ゼンレスゾーンゼロ」とのコラボイベントが開催",
-      "link": "https://www.4gamer.net/games/599/G059954/20261223015/",
+      "title": "「NGS ver.2」，高難度常設クエスト「ルシエル変異区画調査」を追加",
+      "link": "https://www.4gamer.net/games/521/G052100/20261223044/",
       "source": "4Gamer",
-      "published": "2026-12-23 15:06",
-      "summary": "HoYoverseは本日，スペースファンタジーRPG「崩壊：スターレイル」をVer.4.8「フィルムから来た旅人」へアップデートした。今回のアップデートでは，アクションRPG「ゼンレスゾーンゼロ」とのコラボイベントが開催"
+      "published": "2026-12-23 20:08",
+      "summary": ""
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -84,18 +84,18 @@
       "summary": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 Nintendo"
     },
     {
-      "title": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 - GameWith",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uN3lzNkhDN21Ra1BCQmxHWGpuQ1lpNUJveGthNUVnUFR1QTdTdnlKYzlIOEJ3anZhYmc2dkJtcF9vc2dlM0hucnBNRjN3TllMRzZiNXBn?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-12-23 11:23",
-      "summary": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 GameWith"
-    },
-    {
       "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTUMwek9oWVpyZ3N4NkxTLXJwcW9VOG42R2dBSG40cW9CRTR6MDhGQVd5a2JnYXhfNEJzNnpFckhLMVNITW9DbTZzdEV3OXBSbnNKTG12UnZvNElnX0RZZjhsU2xnZzg2b2E5dVFJVmlseTJBZjhtdDlTNml4VXc?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-27 17:00",
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
+    },
+    {
+      "title": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 - GameWith",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uN3lzNkhDN21Ra1BCQmxHWGpuQ1lpNUJveGthNUVnUFR1QTdTdnlKYzlIOEJ3anZhYmc2dkJtcF9vc2dlM0hucnBNRjN3TllMRzZiNXBn?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-12-23 11:23",
+      "summary": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 GameWith"
     },
     {
       "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
@@ -121,46 +121,46 @@
   ],
   "videos": [
     {
-      "title": "ウルショの練習始めました【スプラシューター】",
-      "channel": "OhshigeTomato",
+      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
+      "channel": "ぷーの実況がむしゃらスプラトゥーン",
       "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=egMLMfT77Wk",
-      "thumbnail": "https://i.ytimg.com/vi/egMLMfT77Wk/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=lHLNbYBAoDc",
+      "thumbnail": "https://i.ytimg.com/vi/lHLNbYBAoDc/hqdefault.jpg"
     },
     {
-      "title": "風呂スキップ / 楽しくかけ湯 スプラ3 オーバーフロッシャー オヒョウ海運 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
-      "channel": "むふれ チャージャー克服ちゃんねる",
+      "title": "スプラシューターエリアチャレンジ＃1【Splatoon3】",
+      "channel": "これからはサトゥーがてきとうにゲームするってよch",
       "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=7ACUrJrhwwg",
-      "thumbnail": "https://i.ytimg.com/vi/7ACUrJrhwwg/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=rNLoDu1FV3M",
+      "thumbnail": "https://i.ytimg.com/vi/rNLoDu1FV3M/hqdefault.jpg"
     },
     {
-      "title": "ノヴァブラスターが面白い！ #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
-      "channel": "ちゃばたけちゃんねる",
+      "title": "全員倒して抑えるスプラシューター【スプラトゥーン3】 #splatoon3 #スプラ3 #スプラトゥーン3",
+      "channel": "Luck/ラック",
       "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=R8F1PAuK-2c",
-      "thumbnail": "https://i.ytimg.com/vi/R8F1PAuK-2c/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=0wMrooRnKBc",
+      "thumbnail": "https://i.ytimg.com/vi/0wMrooRnKBc/hqdefault.jpg"
     },
     {
-      "title": "【XP2912】2026年 激ウマキャラコン集 #shorts",
-      "channel": "せどら / Cédrat:",
+      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
+      "channel": "ぷーの実況がむしゃらスプラトゥーン",
       "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=O6E5ibv-jo0",
-      "thumbnail": "https://i.ytimg.com/vi/O6E5ibv-jo0/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=wKO8pkWsIzA",
+      "thumbnail": "https://i.ytimg.com/vi/wKO8pkWsIzA/hqdefault.jpg"
     },
     {
-      "title": "スプラシューターの成長 #shorts",
-      "channel": "おしな",
+      "title": "Xマッチ 少し",
+      "channel": "しょうちゃん",
       "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=DVCCmug2yrE",
-      "thumbnail": "https://i.ytimg.com/vi/DVCCmug2yrE/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=mmVWghl60Vc",
+      "thumbnail": "https://i.ytimg.com/vi/mmVWghl60Vc/hqdefault.jpg"
     },
     {
-      "title": "カンモン突破 / ラクト苦行385回 スプラ3 LACT-450 キンメダイ美術館 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
-      "channel": "むふれ チャージャー克服ちゃんねる",
+      "title": "神チャーインキをありがとう #スプラトゥーン3 #splatoon3",
+      "channel": "らけな",
       "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=ZCrdlyAaeZ4",
-      "thumbnail": "https://i.ytimg.com/vi/ZCrdlyAaeZ4/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=W6bUDFOPsW8",
+      "thumbnail": "https://i.ytimg.com/vi/W6bUDFOPsW8/hqdefault.jpg"
     }
   ]
 }
