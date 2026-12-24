@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 07:29 JST",
+  "updated_at": "2026-12-24 19:49 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,20 +63,6 @@
   ],
   "news": [
     {
-      "title": "「鳴潮」Ver.4.0試遊会のお祭り騒ぎをフォトレポート。無法者に，美男美女に，本社見学にと写真大量",
-      "link": "https://www.4gamer.net/games/634/G063420/20261211080/",
-      "source": "4Gamer",
-      "published": "2026-12-24 07:00",
-      "summary": "「鳴潮」Ver.4.0実装に先駆けて行われた，中国メディア試遊会。その“お祭り騒ぎな一部始終”をフォトレポートでお届けする。会場の無法者に，美男美女に，本社見学に，生のモーションキャプチャにと大量の写真でご紹介。"
-    },
-    {
-      "title": "「NGS ver.2」，高難度常設クエスト「ルシエル変異区画調査」を追加",
-      "link": "https://www.4gamer.net/games/521/G052100/20261223044/",
-      "source": "4Gamer",
-      "published": "2026-12-23 20:08",
-      "summary": ""
-    },
-    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -89,13 +75,6 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-27 17:00",
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
-    },
-    {
-      "title": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 - GameWith",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uN3lzNkhDN21Ra1BCQmxHWGpuQ1lpNUJveGthNUVnUFR1QTdTdnlKYzlIOEJ3anZhYmc2dkJtcF9vc2dlM0hucnBNRjN3TllMRzZiNXBn?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-12-23 11:23",
-      "summary": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 GameWith"
     },
     {
       "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
@@ -117,50 +96,71 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-17 17:00",
       "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
+    },
+    {
+      "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 - GAME Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Na2l2ZU81T2dJbzBGTjhUM21YRHZxc011UDJkSVdlRGZSYjZ5VHhnWnFPLUVHZW5VeG12eUViT3VBM1gydFZQWVI0ZlAwb0dMNTZCV0hCTWN0UUJjU3lxWUJ0cE1YQQ?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-27 17:00",
+      "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正 GAME Watch"
+    },
+    {
+      "title": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 - GameWith",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uN3lzNkhDN21Ra1BCQmxHWGpuQ1lpNUJveGthNUVnUFR1QTdTdnlKYzlIOEJ3anZhYmc2dkJtcF9vc2dlM0hucnBNRjN3TllMRzZiNXBn?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-12-23 11:23",
+      "summary": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 GameWith"
+    },
+    {
+      "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     }
   ],
   "videos": [
     {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=lHLNbYBAoDc",
-      "thumbnail": "https://i.ytimg.com/vi/lHLNbYBAoDc/hqdefault.jpg"
+      "title": "【Xマッチ】メリクリ！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
+      "channel": "しゃむねっこch",
+      "published": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=8ygT9C_rYEQ",
+      "thumbnail": "https://i.ytimg.com/vi/8ygT9C_rYEQ/hqdefault.jpg"
     },
     {
-      "title": "スプラシューターエリアチャレンジ＃1【Splatoon3】",
-      "channel": "これからはサトゥーがてきとうにゲームするってよch",
-      "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=rNLoDu1FV3M",
-      "thumbnail": "https://i.ytimg.com/vi/rNLoDu1FV3M/hqdefault.jpg"
+      "title": "絶対にノックアウトしてやるという気概 #022",
+      "channel": "ぜん",
+      "published": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=27IWAWyGMY0",
+      "thumbnail": "https://i.ytimg.com/vi/27IWAWyGMY0/hqdefault.jpg"
     },
     {
-      "title": "全員倒して抑えるスプラシューター【スプラトゥーン3】 #splatoon3 #スプラ3 #スプラトゥーン3",
-      "channel": "Luck/ラック",
-      "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=0wMrooRnKBc",
-      "thumbnail": "https://i.ytimg.com/vi/0wMrooRnKBc/hqdefault.jpg"
+      "title": "【ドーパミン大量】 #スプラトゥーン3 #キルショット #スプラシューター",
+      "channel": "ちいどら",
+      "published": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=fyiEEOpIwVk",
+      "thumbnail": "https://i.ytimg.com/vi/fyiEEOpIwVk/hqdefault.jpg"
     },
     {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=wKO8pkWsIzA",
-      "thumbnail": "https://i.ytimg.com/vi/wKO8pkWsIzA/hqdefault.jpg"
+      "title": "タコはみ出てるよ【Splatoon3】",
+      "channel": "もにか(MonIKA)",
+      "published": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=wtftGqpZNsE",
+      "thumbnail": "https://i.ytimg.com/vi/wtftGqpZNsE/hqdefault.jpg"
     },
     {
       "title": "Xマッチ 少し",
       "channel": "しょうちゃん",
-      "published": "2026-12-23",
+      "published": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=mmVWghl60Vc",
       "thumbnail": "https://i.ytimg.com/vi/mmVWghl60Vc/hqdefault.jpg"
     },
     {
-      "title": "神チャーインキをありがとう #スプラトゥーン3 #splatoon3",
-      "channel": "らけな",
-      "published": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=W6bUDFOPsW8",
-      "thumbnail": "https://i.ytimg.com/vi/W6bUDFOPsW8/hqdefault.jpg"
+      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
+      "channel": "ぷーの実況がむしゃらスプラトゥーン",
+      "published": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=lHLNbYBAoDc",
+      "thumbnail": "https://i.ytimg.com/vi/lHLNbYBAoDc/hqdefault.jpg"
     }
   ]
 }
