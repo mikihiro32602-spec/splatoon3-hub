@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:49 JST",
+  "updated_at": "2026-12-25 07:28 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,6 +63,13 @@
   ],
   "news": [
     {
+      "title": "「hololive Dreams」，自作譜面で対戦できる新モード「バラエティバトル」を12月25日に実装。26日からは最大100連分の無料ガチャがスタート",
+      "link": "https://www.4gamer.net/games/022/G102284/20261224041/",
+      "source": "4Gamer",
+      "published": "2026-12-24 20:50",
+      "summary": "QualiArtsは2026年12月23日，リズム＆RPG「hololiveDreams」の公式番組で，12月25日に大型アップデートを実施すると発表した。新モード「バラエティバトル」では，ミスの少なさや入力の正確さなど"
+    },
+    {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBEMnBYakp5dmNCcld4TE5DcVdKUHpBSjByeXZCR0RYUXJoQkxhZ042SlZEQWxqVTVGcnhCMGtqeVVtQV9CbzQ0dlFyRUNDVFVTb2pHWDdpc1VlS0dIelcyZFdWc1VVWDBzQ1JZMElYdUFWLVlqWVlrNWVzVndTT2hkMzlzdw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -110,16 +117,30 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-12-23 11:23",
       "summary": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 GameWith"
-    },
-    {
-      "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
-      "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     }
   ],
   "videos": [
+    {
+      "title": "ウルショの練習（ほぼ勘）【スプラシューター】",
+      "channel": "OhshigeTomato",
+      "published": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=ioemHDFUovA",
+      "thumbnail": "https://i.ytimg.com/vi/ioemHDFUovA/hqdefault.jpg"
+    },
+    {
+      "title": "開始40秒の猛攻！",
+      "channel": "遊楽角たこし",
+      "published": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=Hrhy9CwguKk",
+      "thumbnail": "https://i.ytimg.com/vi/Hrhy9CwguKk/hqdefault.jpg"
+    },
+    {
+      "title": "味方巻き込んだ罪悪感ぱない #スプラトゥーン3 #splatoon3",
+      "channel": "らけな",
+      "published": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=lXcaR40c_qE",
+      "thumbnail": "https://i.ytimg.com/vi/lXcaR40c_qE/hqdefault.jpg"
+    },
     {
       "title": "【Xマッチ】メリクリ！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
       "channel": "しゃむねっこch",
@@ -140,27 +161,6 @@
       "published": "2026-12-24",
       "url": "https://www.youtube.com/watch?v=fyiEEOpIwVk",
       "thumbnail": "https://i.ytimg.com/vi/fyiEEOpIwVk/hqdefault.jpg"
-    },
-    {
-      "title": "タコはみ出てるよ【Splatoon3】",
-      "channel": "もにか(MonIKA)",
-      "published": "2026-12-24",
-      "url": "https://www.youtube.com/watch?v=wtftGqpZNsE",
-      "thumbnail": "https://i.ytimg.com/vi/wtftGqpZNsE/hqdefault.jpg"
-    },
-    {
-      "title": "Xマッチ 少し",
-      "channel": "しょうちゃん",
-      "published": "2026-12-24",
-      "url": "https://www.youtube.com/watch?v=mmVWghl60Vc",
-      "thumbnail": "https://i.ytimg.com/vi/mmVWghl60Vc/hqdefault.jpg"
-    },
-    {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-24",
-      "url": "https://www.youtube.com/watch?v=lHLNbYBAoDc",
-      "thumbnail": "https://i.ytimg.com/vi/lHLNbYBAoDc/hqdefault.jpg"
     }
   ]
 }
