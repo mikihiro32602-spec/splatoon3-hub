@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 19:41 JST",
+  "updated_at": "2026-12-26 07:29 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -77,13 +77,6 @@
       "summary": ""
     },
     {
-      "title": "「NGS ver.2」，クリスマスの特別実況生放送を本日20：00に配信",
-      "link": "https://www.4gamer.net/games/521/G052100/20261225036/",
-      "source": "4Gamer",
-      "published": "2026-12-25 18:21",
-      "summary": ""
-    },
-    {
       "title": "【アークナイツ：エンドフィールド】ロドス・アイランド号に帰還した管理人を待ち受ける壮絶なストーリーと新たな戦い！ Ver.2.0先行プレイレポ新キャラのワルファリン＆ナンチーも先行体験！",
       "link": "https://game.watch.impress.co.jp/docs/preview/2167174.html",
       "source": "GAME Watch",
@@ -105,21 +98,42 @@
       "summary": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 Nintendo"
     },
     {
-      "title": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 - GameWith",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uN3lzNkhDN21Ra1BCQmxHWGpuQ1lpNUJveGthNUVnUFR1QTdTdnlKYzlIOEJ3anZhYmc2dkJtcF9vc2dlM0hucnBNRjN3TllMRzZiNXBn?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-12-25 03:06",
-      "summary": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 GameWith"
-    },
-    {
       "title": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTUMwek9oWVpyZ3N4NkxTLXJwcW9VOG42R2dBSG40cW9CRTR6MDhGQVd5a2JnYXhfNEJzNnpFckhLMVNITW9DbTZzdEV3OXBSbnNKTG12UnZvNElnX0RZZjhsU2xnZzg2b2E5dVFJVmlseTJBZjhtdDlTNml4VXc?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-27 17:00",
       "summary": "「スプラ3」、更新データVer.12.0.1配信。バンカラマッチでマッチメイクが終了しない問題を修正（GAME Watch） Yahoo!ニュース"
+    },
+    {
+      "title": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 - Nintendo DREAM WEB",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16OGZVTWZTWXU1d08zTmdBdmpCQS14VmdzTEllNVV3cUpMS2xGcXVCbHJ0VGFUNjYyQWZRZDdlTG9GQmJJR2QtUnYxNlUzZTBnOXc?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-18 17:00",
+      "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
+    },
+    {
+      "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-18 17:00",
+      "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
     }
   ],
   "videos": [
+    {
+      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
+      "channel": "ぷーの実況がむしゃらスプラトゥーン",
+      "published": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=M_6FbF800GQ",
+      "thumbnail": "https://i.ytimg.com/vi/M_6FbF800GQ/hqdefault.jpg"
+    },
+    {
+      "title": "ライマ多めのプライムキル集 #スプラトゥーン3 #スプラ #splatoon3 #プライムシューター",
+      "channel": "ホシガリス",
+      "published": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=GGM0mJyGv34",
+      "thumbnail": "https://i.ytimg.com/vi/GGM0mJyGv34/hqdefault.jpg"
+    },
     {
       "title": "シューターXマッチ【スプラトゥーン3】",
       "channel": "Luck/ラック",
@@ -128,39 +142,25 @@
       "thumbnail": "https://i.ytimg.com/vi/irJXWBSlcjk/hqdefault.jpg"
     },
     {
-      "title": "完璧な初動 #023",
-      "channel": "ぜん",
+      "title": "相手100カウントのままノックアウト",
+      "channel": "遊楽角たこし",
       "published": "2026-12-25",
-      "url": "https://www.youtube.com/watch?v=1cCHscCbCA0",
-      "thumbnail": "https://i.ytimg.com/vi/1cCHscCbCA0/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=xB4Gn2O-eDg",
+      "thumbnail": "https://i.ytimg.com/vi/xB4Gn2O-eDg/hqdefault.jpg"
     },
     {
-      "title": "トリプルキル #スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
-      "channel": "ちゃばたけちゃんねる",
+      "title": "【Xマッチ】メリクリメリクリーーーーーーーー！朝活トゥーン！【スプラトゥーン3】 #スプラトゥーン3 #splatoon3 #スプラシューター #お母さん #配信 #short #shorts",
+      "channel": "しゃむねっこch",
       "published": "2026-12-25",
-      "url": "https://www.youtube.com/watch?v=C_d-VBQA4Kw",
-      "thumbnail": "https://i.ytimg.com/vi/C_d-VBQA4Kw/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=aF2JX3BQvsA",
+      "thumbnail": "https://i.ytimg.com/vi/aF2JX3BQvsA/hqdefault.jpg"
     },
     {
-      "title": "ごちそうさま / 逃さない スプラ3 ヒッセンASH ネギトロ炭鉱 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
-      "channel": "むふれ チャージャー克服ちゃんねる",
+      "title": "【XP3332】スプラシューターキル集#スプラシューター #スプラトゥーン3 #スプラ3 #キル集",
+      "channel": "しゅん",
       "published": "2026-12-25",
-      "url": "https://www.youtube.com/watch?v=EjtopVfIvA8",
-      "thumbnail": "https://i.ytimg.com/vi/EjtopVfIvA8/hqdefault.jpg"
-    },
-    {
-      "title": "この時期が一番楽しかったなぁ#スプラトゥーン3 #スプラ3 #スプラシューター #ガチヤグラ",
-      "channel": "抜歯",
-      "published": "2026-12-25",
-      "url": "https://www.youtube.com/watch?v=ZoUgq9S-jm4",
-      "thumbnail": "https://i.ytimg.com/vi/ZoUgq9S-jm4/hqdefault.jpg"
-    },
-    {
-      "title": "スプラトゥーン3 中年おじさん 自分で自分をコーチング 261225_3 XP計測→1463.8 その3",
-      "channel": "スプラトゥーンおじさん",
-      "published": "2026-12-25",
-      "url": "https://www.youtube.com/watch?v=wIRCH5ocI8g",
-      "thumbnail": "https://i.ytimg.com/vi/wIRCH5ocI8g/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=axqPJmV48GQ",
+      "thumbnail": "https://i.ytimg.com/vi/axqPJmV48GQ/hqdefault.jpg"
     }
   ]
 }
