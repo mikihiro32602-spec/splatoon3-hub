@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 07:25 JST",
+  "updated_at": "2026-12-30 19:42 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,18 +63,25 @@
   ],
   "news": [
     {
+      "title": "「NGS ver.2」，期間限定クエスト「ハッピーサンライズ！'27」を追加",
+      "link": "https://www.4gamer.net/games/521/G052100/20261225062/",
+      "source": "4Gamer",
+      "published": "2026-12-30 17:00",
+      "summary": ""
+    },
+    {
+      "title": "「NGS ver.2」，協力型アクションパズル「PICO PARK」とのコラボを2027年2月に開催",
+      "link": "https://www.4gamer.net/games/521/G052100/20261225061/",
+      "source": "4Gamer",
+      "published": "2026-12-30 11:00",
+      "summary": ""
+    },
+    {
       "title": "「PSO2 NGS」，2027年前半ロードマップや1月アップデート情報を公開。6〜7月に4年ぶりとなる新クラス追加",
       "link": "https://www.4gamer.net/games/521/G052100/20261228033/",
       "source": "4Gamer",
       "published": "2026-12-29 22:30",
       "summary": "セガは本日（2026年12月29日），オンラインRPG「PSO2ニュージェネシスver.2」の公式番組「NGSHeadlineWAVE」を配信した。番組で案内された2027年1月のアップデート内容および2027年の展開方"
-    },
-    {
-      "title": "「NGS ヘッドライン WAVE」，本日21：00より配信。 1月のアップデート情報，2027年ロードマップを紹介",
-      "link": "https://www.4gamer.net/games/521/G052100/20261225064/",
-      "source": "4Gamer",
-      "published": "2026-12-29 11:00",
-      "summary": ""
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -98,13 +105,6 @@
       "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
     },
     {
-      "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-18 17:00",
-      "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
-    },
-    {
       "title": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ - AUTOMATON",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWk42X3pvcVlueHA4S0xEUDNmd3pZTzVnSjlhdnFIdnREbVFYYU9TNnNXamhEQ3Z5UXFRYkZFc0gyQ3VHeld1WXdlY3BlU0JGb1hJSmhhT1ZvOFZjOFFGM1FSOFVXM1htTGM0Yw?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
@@ -112,55 +112,55 @@
       "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
     },
     {
-      "title": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 - GameWith",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uN3lzNkhDN21Ra1BCQmxHWGpuQ1lpNUJveGthNUVnUFR1QTdTdnlKYzlIOEJ3anZhYmc2dkJtcF9vc2dlM0hucnBNRjN3TllMRzZiNXBn?oc=5",
+      "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-12-28 05:04",
-      "summary": "【スプラレイダース】アップデートの最新情報まとめ【スプラトゥーン レイダース】 GameWith"
+      "published": "2026-11-18 17:00",
+      "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
     }
   ],
   "videos": [
     {
-      "title": "ウルショの練習その5【スプラシューター】",
-      "channel": "OhshigeTomato",
-      "published": "2026-12-29",
-      "url": "https://www.youtube.com/watch?v=5RVq5kMwodM",
-      "thumbnail": "https://i.ytimg.com/vi/5RVq5kMwodM/hqdefault.jpg"
-    },
-    {
-      "title": "あぶねぇ😅マジで焦った💦 #スプラトゥーン3 #スプラ3 #スプラ #スプラシューター",
-      "channel": "マイカch",
-      "published": "2026-12-29",
-      "url": "https://www.youtube.com/watch?v=StkkW3Y7uNw",
-      "thumbnail": "https://i.ytimg.com/vi/StkkW3Y7uNw/hqdefault.jpg"
-    },
-    {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-29",
-      "url": "https://www.youtube.com/watch?v=VToGgqa2yEM",
-      "thumbnail": "https://i.ytimg.com/vi/VToGgqa2yEM/hqdefault.jpg"
-    },
-    {
-      "title": "スプラシューターで連キル！(189) #スプラトゥーン3 #splatoon3 #スプラ3 #スプラシューター #ウルトラショット",
-      "channel": "りくねこぉ",
-      "published": "2026-12-29",
-      "url": "https://www.youtube.com/watch?v=G8YZJEoWt5g",
-      "thumbnail": "https://i.ytimg.com/vi/G8YZJEoWt5g/hqdefault.jpg"
-    },
-    {
-      "title": "音が気持ちよすぎた #スプラトゥーン3 #splatoon3",
-      "channel": "らけな",
-      "published": "2026-12-29",
-      "url": "https://www.youtube.com/watch?v=-dkGOnSLaTA",
-      "thumbnail": "https://i.ytimg.com/vi/-dkGOnSLaTA/hqdefault.jpg"
-    },
-    {
-      "title": "【ずんだもん実況】スプラシューター ガチエリア（リュウグウターミナル）【スプラ3】",
+      "title": "【ずんだもん実況】スプラシューター ガチエリア（スメーシーワールド・リュウグウターミナル）【スプラ3】",
       "channel": "にゅにゅにゅ",
-      "published": "2026-12-29",
-      "url": "https://www.youtube.com/watch?v=SkVbOkrzYDc",
-      "thumbnail": "https://i.ytimg.com/vi/SkVbOkrzYDc/hqdefault.jpg"
+      "published": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=IRequ1ugv24",
+      "thumbnail": "https://i.ytimg.com/vi/IRequ1ugv24/hqdefault.jpg"
+    },
+    {
+      "title": "3つのブキで敵を全滅させたときの反応www #スプラ3 #shorts",
+      "channel": "えみばん",
+      "published": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=9xXGAytqSI8",
+      "thumbnail": "https://i.ytimg.com/vi/9xXGAytqSI8/hqdefault.jpg"
+    },
+    {
+      "title": "そこには、 / トラ・・ スプラ3 ヴァリアブルローラー マテガイ放水路 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=nsDrhIdqot0",
+      "thumbnail": "https://i.ytimg.com/vi/nsDrhIdqot0/hqdefault.jpg"
+    },
+    {
+      "title": "ちょこっとクリップ37（スプラシューター煌）",
+      "channel": "ルナ",
+      "published": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=P_jF_NzNQtQ",
+      "thumbnail": "https://i.ytimg.com/vi/P_jF_NzNQtQ/hqdefault.jpg"
+    },
+    {
+      "title": "延長中に浮いていいのかい【Splatoon3】",
+      "channel": "もにか(MonIKA)",
+      "published": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=tTSwzRp1Kno",
+      "thumbnail": "https://i.ytimg.com/vi/tTSwzRp1Kno/hqdefault.jpg"
+    },
+    {
+      "title": "【Splatoon3】今日のスプラ 162日目",
+      "channel": "ライチのゲームちゃんねる",
+      "published": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=PSRtiGf3bCY",
+      "thumbnail": "https://i.ytimg.com/vi/PSRtiGf3bCY/hqdefault.jpg"
     }
   ]
 }
