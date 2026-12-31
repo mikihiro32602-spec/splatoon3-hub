@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 19:45 JST",
+  "updated_at": "2027-01-01 07:27 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -121,6 +121,34 @@
   ],
   "videos": [
     {
+      "title": "弓でもキル取れるんです",
+      "channel": "遊楽角たこし",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=CncMT_xFJgc",
+      "thumbnail": "https://i.ytimg.com/vi/CncMT_xFJgc/hqdefault.jpg"
+    },
+    {
+      "title": "【スプラ3】新年早々負けっぱなしでは終われない！",
+      "channel": "とうふちゃんねる",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=erjIaC6_cvI",
+      "thumbnail": "https://i.ytimg.com/vi/erjIaC6_cvI/hqdefault.jpg"
+    },
+    {
+      "title": "【スプラ3】今年最後くらい勝たせてください。【30代社会人】",
+      "channel": "とうふちゃんねる",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=O8HIe6yVy_Q",
+      "thumbnail": "https://i.ytimg.com/vi/O8HIe6yVy_Q/hqdefault.jpg"
+    },
+    {
+      "title": "今年もありがとうございました～ #スプラトゥーン3 #splatoon3",
+      "channel": "らけな",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=2awdfm7DTqI",
+      "thumbnail": "https://i.ytimg.com/vi/2awdfm7DTqI/hqdefault.jpg"
+    },
+    {
       "title": "スプラシューターで連キル！(190) #スプラトゥーン3 #splatoon3 #スプラ3 #スプラシューター #ウルトラショット",
       "channel": "りくねこぉ",
       "published": "2026-12-31",
@@ -133,34 +161,6 @@
       "published": "2026-12-31",
       "url": "https://www.youtube.com/watch?v=dTbnr-BP51E",
       "thumbnail": "https://i.ytimg.com/vi/dTbnr-BP51E/hqdefault.jpg"
-    },
-    {
-      "title": "PPMMドラフト杯 逆転のラストチャンス #shorts #vtuber #スプラトゥーン3 #スプラシューター",
-      "channel": "宍舞ぼの スプラトゥーンCh.",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=kqIRx_A8IFs",
-      "thumbnail": "https://i.ytimg.com/vi/kqIRx_A8IFs/hqdefault.jpg"
-    },
-    {
-      "title": "ザトマの打開は左から #029",
-      "channel": "ぜん",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=5RS9Hz2a45Y",
-      "thumbnail": "https://i.ytimg.com/vi/5RS9Hz2a45Y/hqdefault.jpg"
-    },
-    {
-      "title": "全部ボクの / おいし～ スプラ3 スプラシューター ナメロウ金属 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
-      "channel": "むふれ チャージャー克服ちゃんねる",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=gGvIEyVByUE",
-      "thumbnail": "https://i.ytimg.com/vi/gGvIEyVByUE/hqdefault.jpg"
-    },
-    {
-      "title": "パラシェルター面白い！#スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
-      "channel": "ちゃばたけちゃんねる",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=WkElUDYiAUU",
-      "thumbnail": "https://i.ytimg.com/vi/WkElUDYiAUU/hqdefault.jpg"
     }
   ]
 }
