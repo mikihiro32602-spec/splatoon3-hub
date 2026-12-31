@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:05 JST",
+  "updated_at": "2026-12-31 19:45 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,25 +63,18 @@
   ],
   "news": [
     {
+      "title": "「プロセカ」，イベント「新春！すまいる大作戦☆」を開催。「[2027新春]ブルームフェスティバルガチャ」も実施",
+      "link": "https://www.4gamer.net/games/476/G047609/20261225069/",
+      "source": "4Gamer",
+      "published": "2026-12-31 15:00",
+      "summary": ""
+    },
+    {
       "title": "「NGS ver.2」，期間限定クエスト「ハッピーサンライズ！'27」を追加",
       "link": "https://www.4gamer.net/games/521/G052100/20261225062/",
       "source": "4Gamer",
       "published": "2026-12-30 17:00",
       "summary": ""
-    },
-    {
-      "title": "「NGS ver.2」，協力型アクションパズル「PICO PARK」とのコラボを2027年2月に開催",
-      "link": "https://www.4gamer.net/games/521/G052100/20261225061/",
-      "source": "4Gamer",
-      "published": "2026-12-30 11:00",
-      "summary": ""
-    },
-    {
-      "title": "「PSO2 NGS」，2027年前半ロードマップや1月アップデート情報を公開。6〜7月に4年ぶりとなる新クラス追加",
-      "link": "https://www.4gamer.net/games/521/G052100/20261228033/",
-      "source": "4Gamer",
-      "published": "2026-12-29 22:30",
-      "summary": "セガは本日（2026年12月29日），オンラインRPG「PSO2ニュージェネシスver.2」の公式番組「NGSHeadlineWAVE」を配信した。番組で案内された2027年1月のアップデート内容および2027年の展開方"
     },
     {
       "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。 - Nintendo",
@@ -117,50 +110,57 @@
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-18 17:00",
       "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
+    },
+    {
+      "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
+      "source": "Googleニュース (スプラトゥーン3 アプデ)",
+      "published": "2026-11-17 17:00",
+      "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     }
   ],
   "videos": [
     {
-      "title": "スプラシューターで王冠を目指す朝活顔出しタンクトップXマッチョ！【スプラトゥーン3/Splatoon3】#スプラトゥーン3 #スプラ3 #Splatoon3",
-      "channel": "ぷーの実況がむしゃらスプラトゥーン",
-      "published": "2026-12-30",
-      "url": "https://www.youtube.com/watch?v=-PAFUGEAvbs",
-      "thumbnail": "https://i.ytimg.com/vi/-PAFUGEAvbs/hqdefault.jpg"
+      "title": "スプラシューターで連キル！(190) #スプラトゥーン3 #splatoon3 #スプラ3 #スプラシューター #ウルトラショット",
+      "channel": "りくねこぉ",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=h9yOiLRPgz8",
+      "thumbnail": "https://i.ytimg.com/vi/h9yOiLRPgz8/hqdefault.jpg"
     },
     {
-      "title": "ウルショの練習その6【スプラシューター】",
-      "channel": "OhshigeTomato",
-      "published": "2026-12-30",
-      "url": "https://www.youtube.com/watch?v=zRfeOFZNXQc",
-      "thumbnail": "https://i.ytimg.com/vi/zRfeOFZNXQc/hqdefault.jpg"
+      "title": "【無双】完璧ウルショとエイムであっという間に４タテスシ #shorts",
+      "channel": "KuRoのクリップ博物館",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=dTbnr-BP51E",
+      "thumbnail": "https://i.ytimg.com/vi/dTbnr-BP51E/hqdefault.jpg"
     },
     {
-      "title": "マルミサ発動 まさかの結果",
-      "channel": "遊楽角たこし",
-      "published": "2026-12-30",
-      "url": "https://www.youtube.com/watch?v=KPON8YgpBHE",
-      "thumbnail": "https://i.ytimg.com/vi/KPON8YgpBHE/hqdefault.jpg"
+      "title": "PPMMドラフト杯 逆転のラストチャンス #shorts #vtuber #スプラトゥーン3 #スプラシューター",
+      "channel": "宍舞ぼの スプラトゥーンCh.",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=kqIRx_A8IFs",
+      "thumbnail": "https://i.ytimg.com/vi/kqIRx_A8IFs/hqdefault.jpg"
     },
     {
-      "title": "【スプラ3】30代社会人、Xパワー崩壊のお知らせ。",
-      "channel": "とうふちゃんねる",
-      "published": "2026-12-30",
-      "url": "https://www.youtube.com/watch?v=kUgn0Z7HQ-w",
-      "thumbnail": "https://i.ytimg.com/vi/kUgn0Z7HQ-w/hqdefault.jpg"
+      "title": "ザトマの打開は左から #029",
+      "channel": "ぜん",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=5RS9Hz2a45Y",
+      "thumbnail": "https://i.ytimg.com/vi/5RS9Hz2a45Y/hqdefault.jpg"
     },
     {
-      "title": "年末卍Xマッチ【スプラトゥーン3】",
-      "channel": "Luck/ラック",
-      "published": "2026-12-30",
-      "url": "https://www.youtube.com/watch?v=Zu4lhkb19HQ",
-      "thumbnail": "https://i.ytimg.com/vi/Zu4lhkb19HQ/hqdefault.jpg"
+      "title": "全部ボクの / おいし～ スプラ3 スプラシューター ナメロウ金属 #スプラ3 #スプラトゥーン3 #splatoon3 #ゲーム実況",
+      "channel": "むふれ チャージャー克服ちゃんねる",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=gGvIEyVByUE",
+      "thumbnail": "https://i.ytimg.com/vi/gGvIEyVByUE/hqdefault.jpg"
     },
     {
-      "title": "俺がみんなの分も頑張るよ【スプラトゥーン3】 #スプラトゥーン3 #スプラ3 #splatoon3 #shorts",
-      "channel": "Luck/ラック",
-      "published": "2026-12-30",
-      "url": "https://www.youtube.com/watch?v=t3BvfbsJbC4",
-      "thumbnail": "https://i.ytimg.com/vi/t3BvfbsJbC4/hqdefault.jpg"
+      "title": "パラシェルター面白い！#スプラトゥーン3 #スペースシューター #splatoon3 #スプラ3 #スプラ",
+      "channel": "ちゃばたけちゃんねる",
+      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=WkElUDYiAUU",
+      "thumbnail": "https://i.ytimg.com/vi/WkElUDYiAUU/hqdefault.jpg"
     }
   ]
 }
