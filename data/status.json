@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:27 JST",
+  "updated_at": "2027-01-02 02:59 JST",
   "guides": [
     {
       "category": "アプデ情報",
@@ -63,17 +63,31 @@
   ],
   "news": [
     {
-      "title": "「プロセカ」，イベント「新春！すまいる大作戦☆」を開催。「[2027新春]ブルームフェスティバルガチャ」も実施",
-      "link": "https://www.4gamer.net/games/476/G047609/20261225069/",
+      "title": "「NGS ver.2」，ニューイヤーキャンペーンを開催",
+      "link": "https://www.4gamer.net/games/521/G052100/20261225063/",
       "source": "4Gamer",
-      "published": "2026-12-31 15:00",
+      "published": "2027-01-01 17:00",
       "summary": ""
     },
     {
-      "title": "「NGS ver.2」，期間限定クエスト「ハッピーサンライズ！'27」を追加",
-      "link": "https://www.4gamer.net/games/521/G052100/20261225062/",
+      "title": "「ぶいすぽっ！フェス 2027」が10月9日から11日にかけて開催へ。会場はGMOアリーナさいたま",
+      "link": "https://www.4gamer.net/games/991/G999111/20270101003/",
       "source": "4Gamer",
-      "published": "2026-12-30 17:00",
+      "published": "2027-01-01 11:52",
+      "summary": "Bravegroupは本日（2027年1月1日），VTuberグループ「ぶいすぽっ！」のイベント「ぶいすぽっ！フェス2027」を，10月9日から11日にかけてGMOアリーナさいたまで開催すると発表した。グループ初の全国キ"
+    },
+    {
+      "title": "Steamフェスやインディーイベントのスケジュールを今から押さえよう！ 2027年上半期ゲームイベントカレンダー",
+      "link": "https://www.4gamer.net/games/038/G003821/20261216052/",
+      "source": "4Gamer",
+      "published": "2027-01-01 10:00",
+      "summary": "2027年1月から6月までに予定されているSteamのフェスや国内のゲームイベントなどを，時系列でまとめて紹介する。Steamの各フェスには，参加してくれたらうれしいタイトルも勝手にピックアップしてみたので，上半期の予定"
+    },
+    {
+      "title": "「チェンクロ」，晴れ着姿の「ミゼリア」が登場する新年記念フェスを開催",
+      "link": "https://www.4gamer.net/games/223/G022384/20261225059/",
+      "source": "4Gamer",
+      "published": "2027-01-01 10:00",
       "summary": ""
     },
     {
@@ -98,69 +112,55 @@
       "summary": "『スプラトゥーン3』更新データVer.12.0.0が11月18日配信。バトルやバイトに役立つアイテムも配布 Nintendo DREAM WEB"
     },
     {
-      "title": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ - AUTOMATON",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWk42X3pvcVlueHA4S0xEUDNmd3pZTzVnSjlhdnFIdnREbVFYYU9TNnNXamhEQ3Z5UXFRYkZFc0gyQ3VHeld1WXdlY3BlU0JGb1hJSmhhT1ZvOFZjOFFGM1FSOFVXM1htTGM0Yw?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
-      "summary": "『スプラトゥーン3』明日のアプデで、「Xマッチに2人で参加できる」機能が試験導入へ。フレンドと一緒にXPチャレンジ AUTOMATON"
-    },
-    {
       "title": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 - Saiga NAK",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNThScFgzNVM2VFdGWEVLZWUzU01xM1ZST2s5RWRXamJGM0pVVXk5X016UnhNTFpJZWxOLXdsenlXbHZSVi1xTUNWbFh3dnkwYXVJZjJDX01ENDVMT3FoTm44TFZNVGPSAWxBVV95cUxOaUlXNmxNQ2wzS3JlTDNvVUtuZDhRTGNEUXNJMDBRaG5FeVhaUXpHZnpzRXViajFPSEM1Q1c4Mm5Ma0RWS1RmalpEcWFoZ0g0ejBIdVJ1RklKcHAzZW9mNUVxZWJ0U0pBdTFQVnU?oc=5",
       "source": "Googleニュース (スプラトゥーン3 アプデ)",
       "published": "2026-11-18 17:00",
       "summary": "「スプラトゥーン3」更新データVer.12.0.0が配信開始！多数アイテムが手に入るゲームニュースも同時配信 Saiga NAK"
-    },
-    {
-      "title": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 - ファミ通",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82cjhsNkstc091emkxdzQ5ZTdZcjNka3UxZUhmN2piYlFpX2VlaXdvWF9XRU1tMmdtSE5FcGtwR3NXQ3ZMVUZxS0otRC1DZ0U2MnBnZTltaw?oc=5",
-      "source": "Googleニュース (スプラトゥーン3 アプデ)",
-      "published": "2026-11-17 17:00",
-      "summary": "『スプラトゥーン3』11月18日にアプデVer.12.0.0配信。Xマッチでフレンドと2人組で参加できるように。2026冬 Chill Seasonからの試験導入 ファミ通"
     }
   ],
   "videos": [
     {
-      "title": "弓でもキル取れるんです",
-      "channel": "遊楽角たこし",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=CncMT_xFJgc",
-      "thumbnail": "https://i.ytimg.com/vi/CncMT_xFJgc/hqdefault.jpg"
-    },
-    {
-      "title": "【スプラ3】新年早々負けっぱなしでは終われない！",
-      "channel": "とうふちゃんねる",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=erjIaC6_cvI",
-      "thumbnail": "https://i.ytimg.com/vi/erjIaC6_cvI/hqdefault.jpg"
-    },
-    {
-      "title": "【スプラ3】今年最後くらい勝たせてください。【30代社会人】",
-      "channel": "とうふちゃんねる",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=O8HIe6yVy_Q",
-      "thumbnail": "https://i.ytimg.com/vi/O8HIe6yVy_Q/hqdefault.jpg"
-    },
-    {
-      "title": "今年もありがとうございました～ #スプラトゥーン3 #splatoon3",
+      "title": "あけおめ！サメサメサメ～ #スプラトゥーン3 #splatoon3",
       "channel": "らけな",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=2awdfm7DTqI",
-      "thumbnail": "https://i.ytimg.com/vi/2awdfm7DTqI/hqdefault.jpg"
+      "published": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=EijDJfq7v7s",
+      "thumbnail": "https://i.ytimg.com/vi/EijDJfq7v7s/hqdefault.jpg"
     },
     {
-      "title": "スプラシューターで連キル！(190) #スプラトゥーン3 #splatoon3 #スプラ3 #スプラシューター #ウルトラショット",
-      "channel": "りくねこぉ",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=h9yOiLRPgz8",
-      "thumbnail": "https://i.ytimg.com/vi/h9yOiLRPgz8/hqdefault.jpg"
+      "title": "生存するから強い #shorts #vtuber #スプラトゥーン3 #スプラシューターコラボ",
+      "channel": "宍舞ぼの スプラトゥーンCh.",
+      "published": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=tDo4qkArJQs",
+      "thumbnail": "https://i.ytimg.com/vi/tDo4qkArJQs/hqdefault.jpg"
     },
     {
-      "title": "【無双】完璧ウルショとエイムであっという間に４タテスシ #shorts",
-      "channel": "KuRoのクリップ博物館",
-      "published": "2026-12-31",
-      "url": "https://www.youtube.com/watch?v=dTbnr-BP51E",
-      "thumbnail": "https://i.ytimg.com/vi/dTbnr-BP51E/hqdefault.jpg"
+      "title": "味方神の位置にビーコン置くやん #030",
+      "channel": "ぜん",
+      "published": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=2jB0iEl7sW8",
+      "thumbnail": "https://i.ytimg.com/vi/2jB0iEl7sW8/hqdefault.jpg"
+    },
+    {
+      "title": "スプラシューター一筋、2027年も #スプラトゥーン3 #スプラ #スプラ3 #スプラトゥーン #splatoon3 #shorts",
+      "channel": "とうふちゃんねる",
+      "published": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=zDZKJbRCeBw",
+      "thumbnail": "https://i.ytimg.com/vi/zDZKJbRCeBw/hqdefault.jpg"
+    },
+    {
+      "title": "【スプラ3】デス中に情報を取る！｜スプラシューターコラボ対面強化【コーチング】",
+      "channel": "スプラ上達・コーチング【YutO】",
+      "published": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=OXA5L2VayuU",
+      "thumbnail": "https://i.ytimg.com/vi/OXA5L2VayuU/hqdefault.jpg"
+    },
+    {
+      "title": "スプラシュータードパる瞬間#スプラ3 #ドーパミン #スシ",
+      "channel": "ウニ",
+      "published": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=KUfld0fyqfc",
+      "thumbnail": "https://i.ytimg.com/vi/KUfld0fyqfc/hqdefault.jpg"
     }
   ]
 }
